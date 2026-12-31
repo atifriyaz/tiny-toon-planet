@@ -2,6 +2,12 @@
 
 "on":
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/daily-cartoon.yml"
+      - "generate.py"
   schedule:
     - cron: "30 3 * * *"
 
