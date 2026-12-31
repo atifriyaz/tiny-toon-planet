@@ -25,6 +25,7 @@ jobs:
           MAX_SCENES: "1"
         run: python generate.py
 
+      
       - name: Save episode
         run: |
           git config user.name "Tiny Toon Planet Bot"
