@@ -99,7 +99,7 @@ characters = json.dumps(
     ensure_ascii=False
 )
 
-scenes = episode.get("scenes", [])
+max_scenes = int(os.environ.get("MAX_SCENES", "1"))
 
 if not scenes:
     raise ValueError("Episode has no scenes")
@@ -107,7 +107,7 @@ if not scenes:
 print("Episode:", episode_file.name)
 print("Total scenes:", len(scenes))
 
-for scene in scenes:
+for scene in scenes[:max_scenes]:
     number = scene["scene_number"]
 
     output_file = (
