@@ -1,13 +1,22 @@
 
 import os
 import json
+import re
+import time
 import urllib.request
+import urllib.error
 from datetime import date
+from pathlib import Path
 
 API_KEY = os.environ["GEMINI_API_KEY"]
 MODEL = "gemini-3.5-flash-lite"
 
-prompt = """
+API_URL = (
+    "https://generativelanguage.googleapis.com/"
+    f"v1beta/models/{MODEL}:generateContent"
+)
+
+PROMPT = """
 You are the professional children's animation writer
 for Tiny Toon Planet.
 
@@ -18,8 +27,8 @@ Children aged 4-10.
 
 VIDEO:
 - Target duration: 5 minutes per language version.
-- Hindi version: approximately 550-650 spoken words.
-- English version: approximately 550-650 spoken words.
+- Hindi: approximately 550-650 spoken words.
+- English: approximately 550-650 spoken words.
 - 12 to 15 scenes.
 - 16:9 widescreen animation.
 
@@ -29,11 +38,11 @@ PERMANENT CHARACTERS:
 3. Toto: A funny, lovable little robot with parrot-like features.
 
 CHARACTER CONSISTENCY:
-Keep the same appearance, colors, clothes,
-body proportions and personalities in every scene.
+Keep appearance, colors, clothes, body proportions
+and personalities consistent in every scene.
 
 LANGUAGES:
-Write natural, child-friendly Hindi and English.
+Natural child-friendly Hindi and English.
 Both versions must tell the same story.
 
 EVERY SCENE MUST INCLUDE:
@@ -51,9 +60,9 @@ STORY REQUIREMENTS:
 - Humor and emotional moments.
 - Clear beginning, middle and ending.
 - Positive educational lesson.
-- Original story, not copied from existing cartoons.
+- Original story.
 - No frightening or violent scenes.
-- Smooth continuity between scenes.
+- Smooth continuity.
 
 VISUAL STYLE:
 High-quality colorful 3D children's animation.
@@ -61,9 +70,15 @@ Expressive faces, cinematic lighting,
 beautiful environments and consistent characters.
 No written text or subtitles inside generated images.
 
-RETURN VALID JSON ONLY.
+OUTPUT RULES:
+Return ONLY valid JSON.
+Use double quotes for all keys and strings.
+Do not use trailing commas.
+Do not include Markdown or code fences.
+Escape quotation marks inside strings.
+Do not omit any required fields.
 
-Required JSON structure:
+Required structure:
 {
   "title_hi": "",
   "title_en": "",
@@ -75,54 +90,184 @@ Required JSON structure:
   "moral_hi": "",
   "moral_en": ""
 }
-
-Do not return Markdown or code fences.
-Ensure valid JSON.
 """
 
-url = (
-    "https://generativelanguage.googleapis.com/"
-    f"v1beta/models/{MODEL}:generateContent"
-)
 
-payload = {
-    "contents": [{
-        "parts": [{"text": prompt}]
-    }],
-    "generationConfig": {
-        "responseMimeType": "application/json",
-        "temperature": 0.8
-    }
-}
+def extract_json(text):
+    """Extract and parse a JSON object safely."""
 
-request = urllib.request.Request(
-    url,
-    data=json.dumps(payload).encode("utf-8"),
-    headers={
-        "Content-Type": "application/json",
-        "x-goog-api-key": API_KEY
-    },
-    method="POST"
-)
+    text = text.strip()
 
-with urllib.request.urlopen(request, timeout=180) as response:
-    result = json.loads(response.read())
+    # Remove Markdown code fences if Gemini adds them.
+    text = re.sub(r"^```(?:json)?\s*", "", text)
+    text = re.sub(r"\s*```$", "", text)
 
-text = result["candidates"][0]["content"]["parts"][0]["text"]
+    # Find the beginning of the JSON object.
+    start = text.find("{")
 
-episode = json.loads(text)
+    if start == -1:
+        raise ValueError("No JSON object found in Gemini response")
 
-assert len(episode["scenes"]) >= 12, "Not enough scenes"
-assert episode["title_hi"] and episode["title_en"]
+    # Parse the first complete JSON object.
+    decoder = json.JSONDecoder()
+    episode, end = decoder.raw_decode(text[start:])
 
-os.makedirs("episodes", exist_ok=True)
+    return episode
 
-filename = f"episodes/{date.today()}-episode.json"
+
+def generate_episode():
+
+    for attempt in range(1, 4):
+
+        print(f"Generating episode: attempt {attempt}/3")
+
+        retry_prompt = PROMPT
+
+        if attempt > 1:
+            retry_prompt += """
+IMPORTANT:
+Your previous response was invalid.
+Generate a completely new response.
+Return complete, strictly valid JSON.
+Never truncate the output.
+"""
+
+        payload = {
+            "contents": [{
+                "parts": [{"text": retry_prompt}]
+            }],
+            "generationConfig": {
+                "responseMimeType": "application/json",
+                "temperature": 0.7,
+                "maxOutputTokens": 12000
+            }
+        }
+
+        request = urllib.request.Request(
+            API_URL,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "x-goog-api-key": API_KEY
+            },
+            method="POST"
+        )
+
+        try:
+            with urllib.request.urlopen(
+                request, timeout=240
+            ) as response:
+                result = json.loads(response.read())
+
+            candidates = result.get("candidates", [])
+
+            if not candidates:
+                raise ValueError(
+                    f"No candidates returned: {result}"
+                )
+
+            candidate = candidates[0]
+
+            finish_reason = candidate.get("finishReason")
+            print("Finish reason:", finish_reason)
+
+            parts = candidate.get(
+                "content", {}
+            ).get("parts", [])
+
+            text = "".join(
+                part.get("text", "")
+                for part in parts
+            )
+
+            if not text:
+                raise ValueError("Gemini returned empty text")
+
+            episode = extract_json(text)
+
+            # Validate essential episode fields.
+            required = [
+                "title_hi",
+                "title_en",
+                "description_hi",
+                "description_en",
+                "character_bible",
+                "scenes",
+                "moral_hi",
+                "moral_en"
+            ]
+
+            for field in required:
+                if field not in episode:
+                    raise ValueError(
+                        f"Missing required field: {field}"
+                    )
+
+            if len(episode["scenes"]) < 12:
+                raise ValueError("Episode has fewer than 12 scenes")
+
+            if len(episode["scenes"]) > 15:
+                raise ValueError("Episode has more than 15 scenes")
+
+            if not episode["title_hi"] or not episode["title_en"]:
+                raise ValueError("Episode title is missing")
+
+            print("Episode JSON validated successfully!")
+            return episode
+
+        except urllib.error.HTTPError as error:
+            details = error.read().decode(
+                "utf-8", errors="replace"
+            )
+            print("Gemini HTTP error:", error.code)
+            print(details[:2000])
+
+        except (
+            json.JSONDecodeError,
+            ValueError,
+            KeyError,
+            IndexError
+        ) as error:
+            print("Generation/JSON error:", error)
+
+            if "text" in locals() and text:
+                position = getattr(error, "pos", 0)
+                print(
+                    "Response near error:",
+                    text[max(0, position - 150):
+                         position + 300]
+                )
+
+        except urllib.error.URLError as error:
+            print("Network error:", error)
+
+        if attempt < 3:
+            time.sleep(5)
+
+    raise RuntimeError(
+        "Episode generation failed after 3 attempts."
+    )
+
+
+# Generate and save episode.
+episode = generate_episode()
+
+output_dir = Path("episodes")
+output_dir.mkdir(parents=True, exist_ok=True)
+
+filename = output_dir / f"{date.today()}-episode.json"
 
 with open(filename, "w", encoding="utf-8") as file:
-    json.dump(episode, file, ensure_ascii=False, indent=2)
+    json.dump(
+        episode,
+        file,
+        ensure_ascii=False,
+        indent=2
+    )
 
-print("Episode created:", filename)
+print("\nEPISODE CREATED SUCCESSFULLY!")
+print("File:", filename)
 print("Hindi:", episode["title_hi"])
 print("English:", episode["title_en"])
 print("Scenes:", len(episode["scenes"]))
+
