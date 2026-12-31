@@ -88,11 +88,14 @@ def main():
                 print(f"{language} upload: {int(status.progress() * 100)}%")
         thumbnail_path = Path("output") / f"{today}-thumbnail-{language}.jpg"
         if thumbnail_path.exists():
-            youtube.thumbnails().set(
-                videoId=response["id"],
-                media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg")
-            ).execute()
-            print(f"Custom thumbnail set for {language} video")
+            try:
+                youtube.thumbnails().set(
+                    videoId=response["id"],
+                    media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg")
+                ).execute()
+                print(f"Custom thumbnail set for {language} video")
+            except Exception as error:
+                print(f"Thumbnail upload skipped for {language}: {error}")
 
         print(f"Uploaded {language} video: https://youtu.be/{response['id']}")
 
