@@ -86,6 +86,14 @@ def main():
             status, response = request.next_chunk()
             if status:
                 print(f"{language} upload: {int(status.progress() * 100)}%")
+        thumbnail_path = Path("output") / f"{today}-thumbnail-{language}.jpg"
+        if thumbnail_path.exists():
+            youtube.thumbnails().set(
+                videoId=response["id"],
+                media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg")
+            ).execute()
+            print(f"Custom thumbnail set for {language} video")
+
         print(f"Uploaded {language} video: https://youtu.be/{response['id']}")
 
 
