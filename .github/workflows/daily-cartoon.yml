@@ -1,4 +1,4 @@
-"name: Tiny Toon Planet Daily Story
+name: Tiny Toon Planet Daily Story
 
 "on":
   workflow_dispatch:
