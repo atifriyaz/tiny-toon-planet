@@ -99,7 +99,10 @@ characters = json.dumps(
     ensure_ascii=False
 )
 
+scenes = episode.get("scenes", [])
+
 max_scenes = int(os.environ.get("MAX_SCENES", "1"))
+
 
 if not scenes:
     raise ValueError("Episode has no scenes")
