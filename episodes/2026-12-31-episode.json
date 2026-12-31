@@ -1,265 +1,271 @@
 {
-  "title_hi": "चिक्कू, मिली और टोटो का जादुई पेड़",
-  "title_en": "Chiku, Mili, and Toto's Magical Tree",
-  "description_hi": "चिक्कू खरगोश, मिली लोमड़ी और टोटो रोबोट मिलकर एक जादुई पेड़ की मदद करते हैं और सीखते हैं कि मिलजुलकर काम करने से हर मुश्किल आसान हो जाती है।",
-  "description_en": "Chiku the rabbit, Mili the fox, and Toto the robot help a magical tree and learn that teamwork makes every difficult task easy.",
+  "title_hi": "चिक्कू और खोया हुआ रोबोट",
+  "title_en": "Chiku and the Lost Robot",
+  "description_hi": "चिक्कू खरगोश, मिली लोमड़ी औरोटो रोबोट एक जादुई चमकते हुए फल की तलाश में निकलते हैं और सीखते हैं कि मिलजुलकर काम करने से हर मुश्किल आसान हो जाती है।",
+  "description_en": "Chiku the rabbit, Mili the fox, and Toto the robot go on a fun adventure to find a magical glowing fruit, learning that teamwork makes every challenge easy.",
   "target_duration_seconds": 300,
   "character_bible": [
     {
-      "name": "Chiku",
-      "description": "A cute, cheerful little rabbit with fluffy white fur, wearing blue overalls and a yellow scarf. Expressive and energetic."
+      "name_hi": "चिक्कू",
+      "name_en": "Chiku",
+      "description_hi": "एक प्यारा, हँसमुख और ऊर्जावान छोटा खरगोश जिसकी नीली ओवरऑल ड्रेस है।",
+      "description_en": "A cute, cheerful, and energetic little rabbit wearing blue overalls."
     },
     {
-      "name": "Mili",
-      "description": "A clever, friendly little fox with bright orange fur, a bushy tail, and a smart green tunic. Always ready with a brilliant idea."
+      "name_hi": "मिली",
+      "name_en": "Mili",
+      "description_hi": "एक चालाक, मिलनसार और बुद्धिमान छोटी लोमड़ी जिसने लाल स्कार्फ पहना है।",
+      "description_en": "A clever, friendly, and smart little fox wearing a red scarf."
     },
     {
-      "name": "Toto",
-      "description": "A funny, lovable little robot with parrot-like features, metallic blue and red body, and glowing antenna. Speaks with cheerful robotic beeps."
+      "name_hi": "ोटो",
+      "name_en": "Toto",
+      "description_hi": "एक प्यारा, रोबोटिक तोते जैसा जीव जिसके पंख पीले और हरे रंग के हैं और पेट पर स्क्रीन है।",
+      "description_en": "A funny robotic parrot-like creature with yellow and green metallic feathers and a screen on its tummy."
     }
   ],
   "scenes": [
     {
       "scene_number": 1,
-      "visual_description": "A vibrant 3D sunny meadow filled with colorful flowers and green hills. Chiku the rabbit in blue overalls, Mili the fox in a green tunic, and Toto the robotic parrot stand together smiling.",
-      "narrator_hi": "सुंदर नंदन वन में सूरज की सुनहरी किरणें बिखरी हुई थीं। चिक्कू खरगोश, मिली लोमड़ी और प्यारा रोबोट टोटो एक जादुई पेड़ के पास खेल रहे थे।",
-      "narrator_en": "Golden sun rays spread across the beautiful enchanting forest. Chiku the rabbit, Mili the fox, and the cute robot Toto were playing near a magical tree.",
+      "visual_description": "A vibrant 3D sunny meadow in Tiny Toon Planet with sparkling flowers, fluffy clouds, and crystal-clear streams. Chiku the rabbit is happily jumping around while Mili the fox and Toto the robot wave cheerfully.",
+      "narrator_hi": "छोटे टूइन टून ग्रह के एक खूबसूरत और चमकीले दिन, हमारे प्यारे दोस्त चिक्कू, मिली और ओटो एक मजेदार रोमांच की शुरुआत करने के लिए पूरी तरह तैयार हैं।",
+      "narrator_en": "On a bright and beautiful day in Tiny Toon Planet, our lovely friends Chiku, Mili, and Toto are all set to begin a super fun adventure.",
       "dialogues": [
         {
           "character": "Chiku",
-          "text_hi": "वाह दोस्तों, आज का दिन कितना प्यारा है! चलो इस बड़े जादुई पेड़ के पास खेलें।",
-          "text_en": "Wow friends, what a lovely day today! Let us go play near this big magical tree."
+          "text_hi": "नमस्ते दोस्तों! आज का दिन कितना सुहाना है। चलो आज कोई नई जादुई चीज़ ढूँढते हैं!",
+          "text_en": "Hello friends! Today is such a wonderful day. Let's go find something magical!"
         },
         {
           "character": "Mili",
-          "text_hi": "हाँ चिक्कू, और सुनो! इस पेड़ के फल हमेशा हमारी मदद करते हैं।",
-          "text_en": "Yes Chiku, and listen! The fruits of this tree always help us."
+          "text_hi": "हाँ चिक्कू! मैंने सुना है कि विस्परिंग जंगल में आज जादुई चमकता फल उगने वाला है।",
+          "text_en": "Yes Chiku! I heard the magical glowing fruit is going to bloom in Whispering Woods today."
         }
       ],
-      "sound_effects": "Cheerful chirping birds, gentle breeze, soft playful music.",
-      "camera_direction": "Wide panning shot of the sunny meadow, zooming in on the three friends."
+      "sound_effects": "Cheerful upbeat cartoon music, birds chirping, gentle wind blowing.",
+      "camera_direction": "Wide panning shot of the sunny meadow, zooming in smoothly on Chiku's joyful face."
     },
     {
       "scene_number": 2,
-      "visual_description": "Close up of the magical tree which looks sad. Its leaves are drooping and glowing fruits are dull. Chiku and Mili look worried.",
-      "narrator_hi": "लेकिन आज वह जादुई पेड़ बहुत उदास लग रहा था। उसकी पत्तियाँ झुकी हुई थीं और उसके जादुई फल चमक नहीं रहे थे।",
-      "narrator_en": "But today that magical tree looked very sad. Its leaves were drooping and its magical fruits were not glowing at all.",
+      "visual_description": "The trio walking along a colorful path leading towards Whispering Woods. Giant sparkling mushrooms and singing flowers line the pathway under golden cinematic sunlight.",
+      "narrator_hi": "हँसते गाते हमारे दोस्त जादुई विस्परिंग जंगल की तरफ बढ़ चले। रास्ते में रंग-बिरंगे फूल उन्हें देखकर मुस्कुरा रहे थे और ओटो अपनी रोबोटिक धुन गुनगुना रहा था।",
+      "narrator_en": "Laughing and singing, our friends marched towards the magical Whispering Woods. Colorful flowers smiled at them along the path while Toto hummed a robotic tune.",
       "dialogues": [
         {
           "character": "Toto",
-          "text_hi": "बीप बोप! पेड़ बीमार लगता है। हमें तुरंत कुछ करना होगा दोस्तों!",
-          "text_en": "Beep bop! The tree looks sick. We must do something immediately friends!"
+          "text_hi": "बीप-बूप! मेरा सेंसर कह रहा है कि रास्ता बहुत रोमांचक होने वाला है। स्क्वाॅक!",
+          "text_en": "Beep-boop! My sensor says the path ahead is going to be super exciting. Squeak!"
         },
         {
           "character": "Chiku",
-          "text_hi": "ओह बेचारा पेड़! क्या इसकी जड़ में पानी की कमी हो गई है मिली?",
-          "text_en": "Oh poor tree! Has it run out of water at its roots, Mili?"
+          "text_hi": "वाह ओटो! तुम्हारी आवाज़ आज जंगल के संगीत जैसी लग रही है।",
+          "text_en": "Wow Toto! Your voice sounds just like the music of the forest today."
         }
       ],
-      "sound_effects": "Sad robotic beep, gentle rustling of dry leaves.",
-      "camera_direction": "Medium shot shifting focus from the friends to the drooping tree."
+      "sound_effects": "Footsteps on soft grass, light musical chimes, Toto's robotic beeps.",
+      "camera_direction": "Medium tracking shot moving alongside the characters as they walk forward together."
     },
     {
       "scene_number": 3,
-      "visual_description": "Mili the fox kneels down and touches the dry soil near the tree roots. She has a thoughtful expression.",
-      "narrator_hi": "बुद्धिमान मिली ने तुरंत घुटनों के बल बैठकर जमीन की मिट्टी को छुआ और समस्या का कारण खोजने लगी।",
-      "narrator_en": "Clever Mili immediately knelt down, touched the soil near the roots, and started figuring out the cause of the problem.",
+      "visual_description": "Entering the dense Whispering Woods where giant glowing trees cast a soft purple and blue light. Twinkling fireflies dance in the gentle breeze around the characters.",
+      "narrator_hi": "वे जैसे ही विस्परिंग जंगल के अंदर पहुँचे, चारों तरफ नीली और बैंगनी रोशनी फैल गई। चमकते हुए जुगनू उनका स्वागत करने के लिए नाचने लगे।",
+      "narrator_en": "As soon as they entered the Whispering Woods, soft blue and purple lights glowed all around. Twinkling fireflies danced to welcome them.",
       "dialogues": [
         {
           "character": "Mili",
-          "text_hi": "रुकिए दोस्तों! मिट्टी बहुत सूखी है और इसके चारों ओर बड़े-बड़े पत्थर आ गए हैं।",
-          "text_en": "Wait friends! The soil is very dry and large heavy stones have blocked its way."
+          "text_hi": "देखो वो बड़े पेड़! किता प्यारा नजारा है। हमें चमकता फल यहीं कहीं मिलना चाहिए।",
+          "text_en": "Look at those giant trees! What a lovely view. We should find the glowing fruit right around here."
         },
         {
           "character": "Chiku",
-          "text_hi": "अरे हाँ! इन पत्थरों की वजह से पानी जड़ों तक नहीं पहुँच पा रहा है।",
-          "text_en": "Oh yes! Because of these stones, water cannot reach the roots."
+          "text_hi": "मुझे थोड़ी सी ठंड लग रही है, लेकिन मैं डरूंगा नहीं क्योंकि मेरे पास मेरे अच्छे दोस्त हैं।",
+          "text_en": "I feel a little chilly, but I am not scared because I have my wonderful friends."
         }
       ],
-      "sound_effects": "Footsteps on dry grass, curious investigative music.",
-      "camera_direction": "Low angle close-up of Mili examining the soil and stones."
+      "sound_effects": "Mystical forest echo sounds, soft magical sparkles, gentle wind chimes.",
+      "camera_direction": "Low angle shot emphasizing the grand scale of the glowing trees, then panning to the trio."
     },
     {
       "scene_number": 4,
-      "visual_description": "Toto tries to push a large heavy rock near the tree roots with his mechanical hands, straining with funny facial expressions.",
-      "narrator_hi": "टोटो ने अपनी रोबोटिक ताक़त का इस्तेमाल करके उस बड़े पत्थर को हटाने की कोशिश की, लेकिन पत्थर टस से मस नहीं हुआ।",
-      "narrator_en": "Toto used his robotic strength to try and move the big heavy stone, but the rock did not budge an inch.",
+      "visual_description": "The path is blocked by a wide, gentle stream of sparkling blue water with smooth stepping stones covered in slippery colorful moss.",
+      "narrator_hi": "अचानक उनके रास्ते में एक चमकती हुई पानी की धारा आ गई। धारा को पार करने के लिए रंग-बिरंगे पत्थर तो थे, लेकिन वे थोड़े चिकने लग रहे थे।",
+      "narrator_en": "Suddenly, a sparkling stream blocked their path. There were colorful stepping stones to cross, but they looked a little slippery.",
       "dialogues": [
         {
           "character": "Toto",
-          "text_hi": "ज़ोर लगाओ टोटो! उफ़, यह पत्थर तो बहुत भारी है भाई।",
-          "text_en": "Push hard Toto! Oof, this stone is extremely heavy, brother."
+          "text_hi": "चेतावनी! पत्थर चिकने हैं। फिसलने का खतरा है। सावधानी ज़रूरी है!",
+          "text_en": "Warning! Stones are slippery. Slipping hazard detected. Caution required!"
         },
         {
           "character": "Chiku",
-          "text_hi": "अरे टोटो अकेला यह काम नहीं कर पाएगा। हमें मिलकर ज़ोर लगाना होगा।",
-          "text_en": "Oh Toto cannot do this alone. We will all have to push together."
+          "text_hi": "अरे वाह, पानी कितना साफ है! लेकिन हम इस पार कैसे जाएँगे?",
+          "text_en": "Oh wow, the water is so clear! But how are we going to cross to the other side?"
         }
       ],
-      "sound_effects": "Straining robotic servo sounds, heavy pushing grunt.",
-      "camera_direction": "Dynamic medium shot focusing on Toto struggling against the rock."
+      "sound_effects": "Flowing water gurgling, splash sounds, electronic warning buzz from Toto.",
+      "camera_direction": "Medium shot panning from the flowing stream up to the worried faces of Chiku and Mili."
     },
     {
       "scene_number": 5,
-      "visual_description": "Chiku and Mili rush to help Toto. All three friends push the heavy rock together, their faces showing determination.",
-      "narrator_hi": "चिक्कू और मिली तुरंत टोटो की मदद के लिए दौड़े। तीनों ने मिलकर एक साथ पत्थर पर अपनी पूरी ताक़त लगा दी।",
-      "narrator_en": "Chiku and Mili immediately ran to help Toto. All three of them put their full strength together to push the rock.",
+      "visual_description": "Mili the clever fox kneels down by the stream, inspecting the stones with a thoughtful expression while pointing towards a sturdy vine hanging from a tree above.",
+      "narrator_hi": "बुद्धिमान मिली ने तुरंत दिमाग लगाया। उसने ऊपर लटकती हुई एक मजबूत लता को देखा और अपनी सूझबूझ से एक शानदार तरकीब निकाल ली।",
+      "narrator_en": "Clever Mili quickly put her mind to work. She spotted a sturdy vine hanging from above and came up with a brilliant idea using her cleverness.",
       "dialogues": [
         {
           "character": "Mili",
-          "text_hi": "एक, दो, तीन... और धक्का दो दोस्तों!",
-          "text_en": "One, two, three... and push harder friends!"
+          "text_hi": "परेशान मत होओ दोस्तों! ओटो उड़ सकता है, चिक्कू लंबी छलांग लगा सकता है, और मैं इस लता को पकड़कर बैलेंस बना सकती हूँ।",
+          "text_en": "Don't worry friends! Toto can fly, Chiku can jump high, and I can hold this vine to keep our balance."
         },
         {
           "character": "Chiku",
-          "text_hi": "हाँ! हम सब मिलकर इस भारी पत्थर को ज़रूर हटा देंगे।",
-          "text_en": "Yes! Together we will definitely remove this heavy stone."
+          "text_hi": "वाह मिली! तुम सचमुच बहुत समझदार हो। चलो मिलकर पार करते हैं!",
+          "text_en": "Wow Mili! You are truly very smart. Let's cross together!"
         }
       ],
-      "sound_effects": "Group effort grunting, uplifting teamwork music swelling.",
-      "camera_direction": "Wide action shot showing all three characters pushing the rock."
+      "sound_effects": "Rustling leaves, confident musical swell, encouraging animal chatter.",
+      "camera_direction": "Close-up on Mili's smiling face, then tilting up to the hanging vine."
     },
     {
       "scene_number": 6,
-      "visual_description": "The heavy rock rolls away with a joyful thud. The friends cheer happily, jumping up and down in the sunny clearing.",
-      "narrator_hi": "एकजुट होकर प्रयास करने से वह भारी पत्थर दूर जा गिरा। तीनों दोस्तों के चेहरे खुशी से खिल उठे और वे नाचने लगे।",
-      "narrator_en": "With united effort, the heavy stone rolled away. The faces of all three friends lit up with joy and they started dancing.",
+      "visual_description": "Chiku joyfully hopping across the slippery stones while holding Mili's extended paw, with Toto flying above them like a friendly green and yellow helicopter.",
+      "narrator_hi": "मिली के साथ और ओटो की मदद से, चिक्कू ने एक-एक करके सारे पत्थर आसानी से पार कर लिए। टीमवर्क ने कमाल कर दिखाया!",
+      "narrator_en": "With Mili's support and Toto's help, Chiku hopped across the stones one by one with ease. Teamwork worked its magic!",
       "dialogues": [
         {
           "character": "Toto",
-          "text_hi": "हूरे! हमने कर दिखाया! टीम वर्क जिंदाबाद!",
-          "text_en": "Hooray! We did it! Long live teamwork!"
+          "text_hi": "शानदार संतुलन! हाई-फाइव दोस्तों! बीप-बूप हुर्रे!",
+          "text_en": "Fantastic balance! High-five friends! Beep-boop hooray!"
         },
         {
           "character": "Chiku",
-          "text_hi": "शानदार! अब हमें जल्दी से नदी से पानी लाना चाहिए।",
-          "text_en": "Wonderful! Now we should quickly bring water from the river."
+          "text_hi": "यह तो बहुत आसान था जब हम सबने मिलकर काम किया!",
+          "text_en": "This was so easy when we all worked together!"
         }
       ],
-      "sound_effects": "Rock rolling thud, cheering voices, joyful celebration chime.",
-      "camera_direction": "Orbiting medium shot capturing the celebratory dance of the trio."
+      "sound_effects": "Happy hop sounds, cheerful giggles, joyful electronic jingle.",
+      "camera_direction": "Dynamic side tracking shot showing all three characters moving in sync across the stream."
     },
     {
       "scene_number": 7,
-      "visual_description": "Chiku and Mili holding a small cute wooden bucket filled with sparkling river water, walking back quickly towards the magical tree.",
-      "narrator_hi": "चिक्कू और मिली नदी से साफ पानी की एक छोटी सी बाल्टी भरकर उत्साह के साथ वापस दौड़े आए।",
-      "narrator_en": "Chiku and Mili ran back enthusiastically, carrying a small wooden bucket filled with clean sparkling water from the river.",
+      "visual_description": "The friends arrive at a clearing where a giant, beautiful magical tree stands. High up on a branch hangs the golden glowing star-fruit, pulsing with warm light.",
+      "narrator_hi": "नदी पार करने के बाद वे एक जादुई खुले मैदान में पहुँचे। वहाँ एक विशाल पेड़ पर वह सुनहरा चमकता हुआ फल झूल रहा था जो सूरज की तरह जगमगा रहा था।",
+      "narrator_en": "After crossing the stream, they reached a magical clearing. High up on a giant tree hung the golden glowing fruit, shining like the sun.",
       "dialogues": [
         {
           "character": "Mili",
-          "text_hi": "पानी आ गया! जल्दी से जड़ों में डालते हैं ताकि पेड़ ताज़ा हो जाए।",
-          "text_en": "The water has arrived! Let us pour it into the roots quickly so the tree freshens up."
+          "text_hi": "देखो! वही है जादुई चमकता फल! यह कितना सुंदर और सुनहरा है।",
+          "text_en": "Look! That's the magical glowing fruit! It is so pretty and golden."
         },
         {
           "character": "Chiku",
-          "text_hi": "हाँ मिली, यह ठंडा पानी हमारे प्यारे पेड़ की प्यास बुझा देगा।",
-          "text_en": "Yes Mili, this cool water will quench the thirst of our dear tree."
+          "text_hi": "लेकिन यह तो बहुत ऊँचाई पर है। हम इसे कैसे तोड़ेंगे?",
+          "text_en": "But it is way up high. How are we going to reach it?"
         }
       ],
-      "sound_effects": "Water splashing softly in the bucket, fast eager footsteps.",
-      "camera_direction": "Tracking shot following Chiku and Mili running with the bucket."
+      "sound_effects": "Soft magical hum, wind blowing through leaves, awe-inspiring musical chords.",
+      "camera_direction": "Wide shot tilting up from the friends to the glowing fruit high on the tree."
     },
     {
       "scene_number": 8,
-      "visual_description": "Close up of the water being poured gently onto the rich dark soil around the magical tree roots. Sparkling magical drops absorb into the earth.",
-      "narrator_hi": "उन्होंने मिलकर ठंडा और ताज़ा पानी पेड़ की जड़ों में डाल दिया। पानी पड़ते ही मिट्टी में जादू जैसी चमक आ गई।",
-      "narrator_en": "Together they poured the cool and fresh water into the roots of the tree. As the water poured, the soil gained a magical glow.",
+      "visual_description": "Toto flying up towards the high branch with his mechanical wings fluttering rapidly, trying to reach the golden fruit while grinning happily.",
+      "narrator_hi": "ओटो अपने यांत्रिक पंखों को फैलाकर तुरंत हवा में उड़ गया। उसने फल तक पहुँचने के लिए पूरी ताकत लगा दी, लेकिन फल थोड़ा और ऊपर था।",
+      "narrator_en": "Toto spread his mechanical wings and flew straight up into the air. He tried his best to reach the fruit, but it was just a bit higher.",
       "dialogues": [
         {
           "character": "Toto",
-          "text_hi": "सिस्टम अपडेट हो रहा है... पेड़ की जड़ें पानी पी रही हैं!",
-          "text_en": "System updating... the tree roots are drinking the water!"
+          "text_hi": "उड़ान परीक्षण सफल! बस थोड़ा सा और... ओह! मैं थोड़ी सी दूरी से चूक गया।",
+          "text_en": "Flight test successful! Just a little more... oops! I missed it by a tiny inch."
         },
         {
           "character": "Chiku",
-          "text_hi": "देखो दोस्तों! पेड़ की पत्तियाँ फिर से हरी होने लगी हैं।",
-          "text_en": "Look friends! The leaves of the tree are turning green again."
+          "text_hi": "ओटो, अकेले मत खींचो! हम तीनों मिलकर पिरामिड बनाएंगे तो तुम आसानी से पहुँच जाओगे।",
+          "text_en": "Toto, don't stretch alone! If all three of us make a pyramid, you can easily reach it."
         }
       ],
-      "sound_effects": "Water pouring sound, magical shimmering chime effect.",
-      "camera_direction": "Macro close-up shot of water soaking into the glowing soil."
+      "sound_effects": "Mechanical whirring of wings, friendly effort grunts, uplifting string music.",
+      "camera_direction": "Medium shot following Toto's flight path towards the glowing fruit."
     },
     {
       "scene_number": 9,
-      "visual_description": "The magical tree starts glowing brightly with rainbow-colored leaves and shimmering fruits. A gentle warm light envelops the scene.",
-      "narrator_hi": "देखते ही देखते वह उदास पेड़ जगमगा उठा। उसकी पत्तियाँ इंद्रधनुषी रंगों में चमकने लगीं और फल मीठी महक बिखेरने लगे।",
-      "narrator_en": "In a blink of an eye, that sad tree began to glow brightly. Its leaves sparkled in rainbow colors and fruits spread a sweet fragrance.",
+      "visual_description": "Chiku and Mili standing firmly on the ground, holding hands to form a stable base, while Toto balances carefully on top of their shoulders to reach the glowing fruit.",
+      "narrator_hi": "चिक्कू और मिली ने मिलकर एक मजबूत आधार बनाया और ओटो उनके कंधों पर चढ़ गया। तीनों ने मिलकर एक अद्भुत पिरामिड बना लिया।",
+      "narrator_en": "Chiku and Mili stood firmly together to make a strong base, and Toto balanced carefully on their shoulders. Together, they formed an amazing pyramid.",
       "dialogues": [
         {
           "character": "Mili",
-          "text_hi": "अरे वाह! यह तो बहुत ही सुंदर नज़ारा है। पेड़ की सेहत बिल्कुल ठीक हो गई है।",
-          "text_en": "Oh wow! This is such a beautiful sight. The tree's health is completely restored."
+          "text_hi": "कसकर पकड़ो चिक्कू! ओटो, अब तुम आसानी से फल तोड़ सकते हो।",
+          "text_en": "Hold tight Chiku! Toto, now you can easily pluck the fruit."
         },
         {
           "character": "Toto",
-          "text_hi": "टोटो बहुत खुश है! जादुई पेड़ फिर से मुस्कुरा रहा है।",
-          "text_en": "Toto is very happy! The magical tree is smiling again."
+          "text_hi": "परफेक्ट स्टेबिलिटी! मेरा हाथ फल तक पहुँच गया है... और यह मिला!",
+          "text_en": "Perfect stability! My hand has reached the fruit... and got it!"
         }
       ],
-      "sound_effects": "Magical wind chimes, sparkling magical growth sound.",
-      "camera_direction": "Wide epic shot revealing the fully revived glowing magical tree."
+      "sound_effects": "Straining fun sounds, triumphant chime, cheerful brass horn fanfare.",
+      "camera_direction": "Low angle medium shot focusing on the team effort, showing their determined and happy expressions."
     },
     {
       "scene_number": 10,
-      "visual_description": "The magical tree drops three sweet glowing star-shaped fruits right into the open hands of Chiku, Mili, and Toto as a thank you gift.",
-      "narrator_hi": "खुश होकर जादुई पेड़ ने अपने तीन मीठे और चमकीले फल धीरे से नीचे गिराए, जो सीधे हमारे तीनों दोस्तों के हाथों में आए।",
-      "narrator_en": "Out of gratitude, the magical tree gently dropped three sweet and glowing fruits right into the open hands of our three friends.",
+      "visual_description": "Toto gently plucking the glowing golden fruit as warm, sparkling light showers down on all three friends like gentle golden confetti.",
+      "narrator_hi": "जैसे ही ओटो ने फल को तोड़ा, चारों तरफ सुनहरी और चमकीली रोशनी की बौछार होने लगी। जंगल का कोना-कोना खुशी से जगमगा उठा।",
+      "narrator_en": "As soon as Toto plucked the fruit, a shower of golden sparkling light rained down on all three friends. Every corner of the forest glowed with joy.",
       "dialogues": [
         {
           "character": "Chiku",
-          "text_hi": "अरे वाह! यह तो पेड़ ने हमें धन्यवाद दिया है। कितने प्यारे फल हैं!",
-          "text_en": "Oh wow! The tree has given this to us as a thank you. What lovely fruits!"
+          "text_hi": "अरे वाह! यह तो बहुत ही शानदार रोशनी है। हमने कर दिखाया!",
+          "text_en": "Oh wow! This is such wonderful light. We did it!"
         },
         {
-          "character": "Mili",
-          "text_hi": "यह हमारी मदद का सबसे अच्छा इनाम है दोस्तों।",
-          "text_en": "This is the best reward for our help, friends."
+          "character": "Toto",
+          "text_hi": "मिशन पूरी तरह सफल! टीमवर्क की जय हो! स्क्वाॅक!",
+          "text_en": "Mission completely successful! Three cheers for teamwork! Squeak!"
         }
       ],
-      "sound_effects": "Soft gentle catching sound, sweet magical bell tone.",
-      "camera_direction": "Medium close-up shot of the fruits landing in their hands."
+      "sound_effects": "Magical sparkle shower, joyful cheers, bright celebratory musical peak.",
+      "camera_direction": "Close-up on the glowing fruit in Toto's metal hand, reflecting in everyone's wide, happy eyes."
     },
     {
       "scene_number": 11,
-      "visual_description": "Chiku, Mili, and Toto sitting happily together under the glowing tree, eating their delicious magical fruits and laughing joyfully.",
-      "narrator_hi": "तीनों दोस्तों ने मिलकर पेड़ की छांव में बैठकर उन स्वादिष्ट फलों का आनंद लिया। चारों तरफ हँसी और खुशी छा गई थी।",
-      "narrator_en": "All three friends sat together under the shade of the tree and enjoyed those delicious fruits. Laughter and happiness spread all around.",
-      "dialogues": [
-        {
-          "character": "Toto",
-          "text_hi": "यामी यामी! यह फल तो दुनिया का सबसे मीठा फल है भाई!",
-          "text_en": "Yummy yummy! This fruit is the sweetest fruit in the world, brother!"
-        },
-        {
-          "character": "Chiku",
-          "text_hi": "और यह सब इसलिए हुआ क्योंकि हमने कभी हार नहीं मानी और साथ मिलकर काम किया।",
-          "text_en": "And this all happened because we never gave up and worked together as a team."
-        }
-      ],
-      "sound_effects": "Happy munching sounds, gentle cheerful background music.",
-      "camera_direction": "Warm medium shot of the trio enjoying their reward together."
-    },
-    {
-      "scene_number": 12,
-      "visual_description": "Chiku, Mili, and Toto standing together, waving goodbye to the glowing magical tree as the sun begins to set in a gorgeous pastel sky.",
-      "narrator_hi": "शाम होने लगी थी और नंदन वन का आसमान सुनहरी रोशनी से भर गया था। दोस्तों ने पेड़ को अलविदा कहा और घर की ओर चल पड़े।",
-      "narrator_en": "Evening was setting in and the forest sky filled with golden light. The friends said goodbye to the tree and started walking home.",
+      "visual_description": "The three friends sitting together on a grassy patch beneath the giant tree, sharing the delicious glowing fruit and laughing happily together under the twilight sky.",
+      "narrator_hi": "अपनी इस शानदार जीत के बाद, तीनों दोस्तों ने ज़मीन पर बैठकर उस जादुई और मीठे फल का आनंद लिया। शाम ढल रही थी और उनके चेहरे पर बड़ी सी मुस्कान थी।",
+      "narrator_en": "After their grand victory, the three friends sat together on the grass, enjoying the sweet magical fruit. Evening was falling with big smiles on their faces.",
       "dialogues": [
         {
           "character": "Mili",
-          "text_hi": "अलविदा हमारे जादुई दोस्त! हम कल फिर तुमसे मिलने आएंगे।",
-          "text_en": "Goodbye our magical friend! We will come to visit you again tomorrow."
+          "text_hi": "यह फल तो बेहद मीठा और स्वादिष्ट है! और इससे भी अच्छी बात यह है कि हमने इसे साथ मिलकर ढूँढा।",
+          "text_en": "This fruit is so sweet and delicious! And the best part is we found it together."
         },
         {
-          "character": "Toto",
-          "text_hi": "बाय-बाय जादुई पेड़! टीम वर्क हमेशा जीतेगा!",
-          "text_en": "Bye-bye magical tree! Teamwork will always win!"
+          "character": "Chiku",
+          "text_hi": "बिल्कुल मिली! अकेले हम शायद नहीं पहुँच पाते, लेकिन साथ मिलकर हम कुछ भी कर सकते हैं।",
+          "text_en": "Exactly Mili! Alone we might not have made it, but together we can do anything."
         }
       ],
-      "sound_effects": "Evening crickets chirping, gentle wind, warm closing music.",
-      "camera_direction": "Wide sunset shot as the three friends wave and walk away."
+      "sound_effects": "Gentle chewing sounds, happy contented sighs, warm acoustic guitar strumming.",
+      "camera_direction": "Medium wide shot showing the trio sitting happily in a circle sharing the fruit."
+    },
+    {
+      "scene_number": 12,
+      "visual_description": "Chiku, Mili, and Toto walking back home along the glowing path as gentle stars twinkle in the violet evening sky of Tiny Toon Planet.",
+      "narrator_hi": "रात होने लगी थी और आसमान में तारे टिमटिमा रहे थे। हमारे प्यारे दोस्त अपने घर की ओर खुशी-खुशी लौट चले, एक नए और सुनहरे कल की उम्मीद के साथ।",
+      "narrator_en": "Night was falling and stars twinkled in the sky. Our lovely friends walked back home happily, looking forward to a bright new tomorrow.",
+      "dialogues": [
+        {
+          "character": "Toto",
+          "text_hi": "आज का दिन मेरी मेमोरी में हमेशा सबसे प्यारा रहेगा। गुड नाइट दोस्तों!",
+          "text_en": "Today will always remain the sweetest memory in my database. Good night friends!"
+        },
+        {
+          "character": "Chiku",
+          "text_hi": "गुड नाइट ओटो, गुड नाइट मिली! कल फिर कोई नया रोमांच करेंगे।",
+          "text_en": "Good night Toto, good night Mili! Tomorrow we will have another new adventure."
+        }
+      ],
+      "sound_effects": "Night crickets chirping, soft lullaby tune, gentle footsteps fading away.",
+      "camera_direction": "Wide cinematic sunset shot panning up to the twinkling starry sky of Tiny Toon Planet."
     }
   ],
-  "moral_hi": "मिलजुलकर काम करने से बड़ी से बड़ी मुश्किल भी आसान हो जाती है।",
-  "moral_en": "Working together makes even the biggest difficulties easy to overcome."
+  "moral_hi": "मिलजुलकर काम करने से बड़ी से बड़ी मुश्किल भी आसान हो जाती है और दोस्ती की ताकत सबसे बड़ी होती है।",
+  "moral_en": "Working together makes even the biggest challenges easy, and the power of friendship is truly the greatest strength."
 }
