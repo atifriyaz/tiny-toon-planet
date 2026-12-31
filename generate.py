@@ -27,9 +27,12 @@ Children aged 4-10.
 
 VIDEO:
 - Target duration: 5 minutes per language version.
-- Hindi: approximately 550-650 spoken words.
-- English: approximately 550-650 spoken words.
+- Hindi: 550-650 spoken words across narration and dialogue.
+- English: 550-650 spoken words across narration and dialogue.
 - 12 to 15 scenes.
+- Each scene must contain enough narration and dialogue to support a full 5-minute episode.
+- Aim for approximately 40-55 spoken words per scene in EACH language.
+- Word count is mandatory; do not provide a short summary.
 - 16:9 widescreen animation.
 
 PERMANENT CHARACTERS:
@@ -115,6 +118,23 @@ def extract_json(text):
     return episode
 
 
+def spoken_word_count(episode, language):
+    """Count narration and dialogue words for one language."""
+    spoken_parts = []
+
+    for scene in episode.get("scenes", []):
+        narrator = scene.get(f"narrator_{language}", "")
+        if narrator:
+            spoken_parts.append(narrator)
+
+        for dialogue in scene.get("dialogues", []):
+            line = dialogue.get(f"text_{language}", "")
+            if line:
+                spoken_parts.append(line)
+
+    return len(" ".join(spoken_parts).split())
+
+
 def generate_episode():
 
     for attempt in range(1, 4):
@@ -126,10 +146,11 @@ def generate_episode():
         if attempt > 1:
             retry_prompt += """
 IMPORTANT:
-Your previous response was invalid.
-Generate a completely new response.
-Return complete, strictly valid JSON.
-Never truncate the output.
+Your previous response failed validation.
+Generate a complete, detailed 5-minute episode, not a short summary.
+The combined narrator and dialogue text MUST contain 550-650 words in Hindi AND 550-650 words in English.
+Aim for 40-55 spoken words per scene in each language.
+Return complete, strictly valid JSON. Never truncate the output.
 """
 
         payload = {
@@ -212,7 +233,17 @@ Never truncate the output.
             if not episode["title_hi"] or not episode["title_en"]:
                 raise ValueError("Episode title is missing")
 
-            print("Episode JSON validated successfully!")
+            for language in ("hi", "en"):
+                word_count = spoken_word_count(episode, language)
+                print(f"Spoken words ({language}):", word_count)
+
+                if word_count < 500 or word_count > 700:
+                    raise ValueError(
+                        f"{language} spoken word count is {word_count}; "
+                        "expected 500-700 words for a 5-minute episode"
+                    )
+
+            print("Episode JSON and spoken word counts validated successfully!")
             return episode
 
         except urllib.error.HTTPError as error:
