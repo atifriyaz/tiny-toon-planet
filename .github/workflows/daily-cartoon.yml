@@ -1,6 +1,6 @@
-name: Tiny Toon Planet Daily Story
+"name: Tiny Toon Planet Daily Story
 
-on:
+"on":
   workflow_dispatch:
   schedule:
     - cron: "30 3 * * *"
