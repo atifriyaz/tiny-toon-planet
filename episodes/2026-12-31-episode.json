@@ -1,57 +1,211 @@
 {
-  "title": "टीनू टूथपेस्ट का कमाल",
-  "description": "एक छोटी और मजेदार कहानी जिसमें छोटू बिल्ली और उसके दोस्त मिलकर मीठा खाने के बाद दांत साफ़ करने की सही आदत सीखते हैं।",
-  "scenes": [
+  "title_hi": "चिक्कू और उड़ता हुआ कद्दू",
+  "title_en": "Chiku and the Flying Pumpkin",
+  "description_hi": "चिक्कू, मिली और टोटो एक जादुई बगीचे में मदद करते हैं और सीखते हैं कि मिलजुलकर काम करने से असंभव काम भी आसान हो जाते हैं।",
+  "description_en": "Chiku, Mili, and Toto help out in a magical garden and learn that working together makes the impossible possible.",
+  "target_duration_seconds": 300,
+  "character_bible": [
     {
-      "visual_description": "सीन 1: 'टीनू टूथपेस्ट का कमाल'। टाइन टूून प्लेनेट का एक रंग-बिरंगा कमरा। चीकू खरगोश और मिली लोमड़ी कमरे में मजे से चॉकलेट और जेली खा रहे हैं।",
-      "narrator": "अरे वाह! टाइन टूून प्लेनेट पर आज बहुत सारी चॉकलेट और मिठाइयां आई हैं। हमारे दोस्त चीकू और मिली बड़े मजे से इन्हें खा रहे हैं!",
-      "dialogues": [
-        {
-          "character": "चीकू",
-          "text": "वाह मिली! यह चॉकलेट तो दुनिया की सबसे टेस्टी चीज़ है। मैं एक और खाऊंगा!"
-        },
-        {
-          "character": "मिली",
-          "text": "हाँ चीकू, मुझे भी बहुत मीठा पसंद है। चलो, सब खत्म कर देते हैं!"
-        }
-      ]
+      "name": "Chiku",
+      "species": "Rabbit",
+      "appearance": "Cute, cheerful little rabbit with fluffy white fur, long floppy ears, wearing a bright yellow t-shirt and blue dungarees.",
+      "personality": "Energetic, optimistic, and always ready to help."
     },
     {
-      "visual_description": "सीन 2: अचानक, उनका छोटा रोबोट दोस्त तोतो तोते जैसा उड़ते हुए आता है और अपना एक दांत पकड़कर 'आह! ओह!' करता है।",
-      "narrator": "अरे! यह कौन आया? यह तो हमारा प्यारा रोबोट दोस्त तोतो है। लेकिन तोतो रो रहा है, उसे क्या हुआ है?",
-      "dialogues": [
-        {
-          "character": "तोतो",
-          "text": "ओह मेरी माँ! मेरे दांत में बहुत तेज दर्द हो रहा है! आह!"
-        },
-        {
-          "character": "चीकू",
-          "text": "अरे तोतो भाई, क्या हुआ? तुम रो क्यों रहे हो?"
-        },
-        {
-          "character": "तोतो",
-          "text": "मैंने कल रात बिना ब्रश किए ढेर सारी टॉफियां खा ली थीं। लगता है दांतों के अंदर कोई कीड़ा शैतानी कर रहा है!"
-        }
-      ]
+      "name": "Mili",
+      "species": "Fox",
+      "appearance": "Clever and friendly little fox with vibrant orange fur, a bushy tail with a white tip, wearing a cute green dress and a red bow.",
+      "personality": "Smart, resourceful, and caring."
     },
     {
-      "visual_description": "सीन 3: बाथरूम का सीन। चीकू, मिली और तोतो शीशे के सामने खड़े हैं। उनके हाथों में चमचमाते हुए टूथब्रश हैं जिनपर मीठी खुशबू वाला टूथपेस्ट लगा है।",
-      "narrator": "तोतो की बात सुनकर चीकू और मिली को अपनी गलती का अहसास हुआ। उन्होंने तुरंत अपने ब्रश उठाए और दांत चमकाने चल दिए!",
-      "dialogues": [
-        {
-          "character": "मिली",
-          "text": "ओह no! अगर हमने ब्रश नहीं किया, तो हमारे दांतों में भी कीड़े लग जाएंगे।"
-        },
-        {
-          "character": "चीकू",
-          "text": "बिल्कुल सही! चलो, ऊपर-नीचे, गोल-गोल, अपने दांतों को चमकाएं!"
-        },
-        {
-          "character": "तोतो",
-          "text": "अब मेरे दांतों का दर्द भी गायब हो गया! टूथपेस्ट ने तो कमाल कर दिया!"
-        }
-      ]
+      "name": "Toto",
+      "species": "Robot-Parrot",
+      "appearance": "Funny, lovable little robot with metallic blue and yellow body, a beak-like speaker, and expressive digital eyes.",
+      "personality": "Humorous, quirky, and loyal."
     }
   ],
-  "moral": "दिन में दो बार ब्रश करना चाहिए और मीठा खाने के बाद कुल्ला जरूर करना चाहिए, ताकि हमारे दांत हमेशा स्वस्थ और चमकदार रहें।"
+  "scenes": [
+    {
+      "scene_number": 1,
+      "visual_description": "Bright 3D sunny morning in Tiny Toon Planet. Chiku the cheerful white rabbit in yellow shirt and blue dungarees bounces joyfully into the frame, holding a basket of colorful carrots.",
+      "narrator_hi": "एक सुनहरी सुबह, टॉय टून प्लैनेट पर चिक्कू खरगोश बहुत खुश था।",
+      "narrator_en": "On a bright sunny morning in Tiny Toon Planet, Chiku the rabbit was very happy.",
+      "dialogues": [
+        {
+          "character": "Chiku",
+          "text_hi": "नमस्ते दोस्तों! आज का दिन कितना प्यारा है!",
+          "text_en": "Hello friends! What a lovely day today!"
+        }
+      ],
+      "sound_effects": "Cheerful upbeat accordion music, birds chirping, hopping sound effects.",
+      "camera_direction": "Medium shot tracking Chiku as he hops forward, then zooms in to his smiling face."
+    },
+    {
+      "scene_number": 2,
+      "visual_description": "Mili the smart orange fox in a green dress and red bow runs up to Chiku, looking excited and waving her arms.",
+      "narrator_hi": "तभी मिली लोमड़ी दौड़ती हुई आई, उसके चेहरे पर एक अजीब सी पहेली थी।",
+      "narrator_en": "Suddenly, Mili the fox ran up with an exciting mystery on her face.",
+      "dialogues": [
+        {
+          "character": "Mili",
+          "text_hi": "चिक्कू! जल्दी आओ, दादाजी के बगीचे में कुछ अजीब हो रहा है!",
+          "text_en": "Chiku! Come quickly, something strange is happening in Grandpa's garden!"
+        }
+      ],
+      "sound_effects": "Fast pattering footsteps, rustling leaves.",
+      "camera_direction": "Two-shot panning from left to right as Mili enters."
+    },
+    {
+      "scene_number": 3,
+      "visual_description": "Toto the metallic blue and yellow robot-parrot flies in upside down, spinning like a top before landing clumsily on a pumpkin.",
+      "narrator_hi": "और तभी हवा में गुलाटी खाते हुए टोटो रोबोट वहाँ आ टपका!",
+      "narrator_en": "And right then, doing a flip in the air, Toto the robot crash-landed!",
+      "dialogues": [
+        {
+          "character": "Toto",
+          "text_hi": "ज़ीप-ज़ोप! कद्दू उड़ रहा है! कद्दू उड़ रहा है!",
+          "text_en": "Zip-zop! The pumpkin is flying! The pumpkin is flying!"
+        }
+      ],
+      "sound_effects": "Robot whirring sound, boing sound on landing.",
+      "camera_direction": "Wide shot showing Toto dropping from top screen onto a giant orange pumpkin."
+    },
+    {
+      "scene_number": 4,
+      "visual_description": "The trio stand in front of a giant, glowing golden pumpkin that is floating two feet off the ground, wobbling gently.",
+      "narrator_hi": "उन्होंने देखा कि बगीचे का सबसे बड़ा कद्दू सचमुच हवा में तैर रहा था!",
+      "narrator_en": "They saw that the biggest pumpkin in the garden was actually floating in the air!",
+      "dialogues": [
+        {
+          "character": "Chiku",
+          "text_hi": "अरे वाह! यह कद्दू गुब्बारे की तरह उड़ कैसे रहा है?",
+          "text_en": "Wow! How is this pumpkin floating like a balloon?"
+        }
+      ],
+      "sound_effects": "Magical floating sparkle sound, gentle wind chimes.",
+      "camera_direction": "Low angle shot emphasizing the giant floating pumpkin with the three friends looking up in awe."
+    },
+    {
+      "scene_number": 5,
+      "visual_description": "Mili walks around the floating pumpkin, inspecting it closely with a magnifying glass while tapping her chin thoughtfully.",
+      "narrator_hi": "मिली अपनी चतुराई से तुरंत मामले की जांच करने लगी।",
+      "narrator_en": "Mili immediately started investigating the mystery with her clever mind.",
+      "dialogues": [
+        {
+          "character": "Mili",
+          "text_hi": "रुको, इसके नीचे जादुई बेरीज चिपकी हुई हैं। इसलिए यह भारी कद्दू उड़ रहा है!",
+          "text_en": "Wait, there are magical berries stuck underneath it. That's why this heavy pumpkin is floating!"
+        }
+      ],
+      "sound_effects": "Magnifying glass sound, inquisitive musical notes.",
+      "camera_direction": "Close-up of Mili crouching down, then panning to the glowing berries underneath."
+    },
+    {
+      "scene_number": 6,
+      "visual_description": "Toto tries to push the floating pumpkin down with his robotic hands, but his feet lift off the ground instead, making him giggle.",
+      "narrator_hi": "टोटो ने कद्दू को नीचे खींचने की कोशिश की, लेकिन वह खुद हवा में तैरने लगा।",
+      "narrator_en": "Toto tried to pull the pumpkin down, but he started floating in the air himself instead.",
+      "dialogues": [
+        {
+          "character": "Toto",
+          "text_hi": "हा-हा! अब उड़ने की बारी मेरी है! वी-हू!",
+          "text_en": "Ha-ha! Now it's my turn to fly! Whee-hoo!"
+        }
+      ],
+      "sound_effects": "Giggling robot sounds, buoyant pop sound.",
+      "camera_direction": "Medium shot capturing Toto floating upside down with legs kicking."
+    },
+    {
+      "scene_number": 7,
+      "visual_description": "Chiku laughs heartily and reaches out to pull Toto down by his metal tail antenna, while Mili holds Chiku's hand for balance.",
+      "narrator_hi": "चिक्कू जोर से हंसा और टोटो को बचाने के लिए आगे बढ़ा।",
+      "narrator_en": "Chiku laughed heartily and stepped forward to rescue Toto.",
+      "dialogues": [
+        {
+          "character": "Chiku",
+          "text_hi": "अरे टोटो, नीचे आओ भाई! हमें इस कद्दू को वापस जमीन पर लाना है।",
+          "text_en": "Hey Toto, come down buddy! We need to bring this pumpkin back to the ground."
+        }
+      ],
+      "sound_effects": "Friendly laughter, playful tug-of-war sound effects.",
+      "camera_direction": "Dynamic action shot, slightly angled to show teamwork."
+    },
+    {
+      "scene_number": 8,
+      "visual_description": "All three friends grab the floating pumpkin together, pulling downwards with all their might in a funny group pose.",
+      "narrator_hi": "तीनों दोस्तों ने मिलकर कद्दू को नीचे खींचने की योजना बनाई।",
+      "narrator_en": "All three friends made a plan to pull the pumpkin down together.",
+      "dialogues": [
+        {
+          "character": "Mili",
+          "text_hi": "एक, दो, तीन... जोर लगाओ!",
+          "text_en": "One, two, three... heave-ho!"
+        }
+      ],
+      "sound_effects": "Straining grunts, funny rope-pulling sound effects.",
+      "camera_direction": "Medium wide shot showing all three straining together."
+    },
+    {
+      "scene_number": 9,
+      "visual_description": "The glowing berries fall off the pumpkin into a small basket, and the pumpkin gently lands back on the garden soil with a soft thud.",
+      "narrator_hi": "जादुई बेरीज हटते ही, कद्दू धीरे से वापस जमीन पर आ गया।",
+      "narrator_en": "As soon as the magical berries were removed, the pumpkin gently landed back on the ground.",
+      "dialogues": [
+        {
+          "character": "Chiku",
+          "text_hi": "हुर्रे! हमने कर दिखाया!",
+          "text_en": "Horray! We did it!"
+        }
+      ],
+      "sound_effects": "Gentle landing thud, triumphant chime sound.",
+      "camera_direction": "Close-up on the pumpkin touching the ground, then panning up to happy faces."
+    },
+    {
+      "scene_number": 10,
+      "visual_description": "The friendly garden gnome appears from behind the bushes, clapping his hands and smiling brightly at the kids.",
+      "narrator_hi": "बगीचे के रखवाले गार्डनर दादा ने मुस्कुराकर तालियां बजाईं।",
+      "narrator_en": "The friendly garden keeper smiled and clapped his hands.",
+      "dialogues": [
+        {
+          "character": "Toto",
+          "text_hi": "वाह भाई वाह! अब यह कद्दू कहीं नहीं भागेगा!",
+          "text_en": "Fantastic! Now this pumpkin won't run away anywhere!"
+        }
+      ],
+      "sound_effects": "Applauding sound, cheerful whimsical flute music.",
+      "camera_direction": "Medium shot panning from the gnome to the trio."
+    },
+    {
+      "scene_number": 11,
+      "visual_description": "Chiku shares fresh carrots, Mili offers berries, and Toto gives a funny robot dance as a celebration around the landed pumpkin.",
+      "narrator_hi": "खुशी में सबने मिलकर एक छोटा सा जश्न मनाया और एक-दूसरे की मदद करने पर मुस्कुराए।",
+      "narrator_en": "To celebrate, they all had a small party and smiled about helping each other.",
+      "dialogues": [
+        {
+          "character": "Mili",
+          "text_hi": "मिलजुलकर काम करने से हर मुश्किल आसान हो जाती है।",
+          "text_en": "Working together makes every difficult task easy."
+        }
+      ],
+      "sound_effects": "Happy celebratory music, cheerful chatter.",
+      "camera_direction": "Wide celebration shot capturing dance moves and joyful expressions."
+    },
+    {
+      "scene_number": 12,
+      "visual_description": "The sun begins to set over Tiny Toon Planet, casting a warm golden glow as Chiku, Mili, and Toto wave goodbye together.",
+      "narrator_hi": "शाम ढलते ही तीनों प्यारे दोस्त अपने घर की ओर चल पड़े।",
+      "narrator_en": "As evening fell, the three lovely friends started walking towards their homes.",
+      "dialogues": [
+        {
+          "character": "Chiku",
+          "text_hi": "कल फिर मिलेंगे एक नए मज़ेदार दिन के साथ! बाय-बाय!",
+          "text_en": "We'll meet again tomorrow with a new fun day! Bye-bye!"
+        }
+      ],
+      "sound_effects": "Gentle evening breeze, soothing lullaby tune, fading bird chirps.",
+      "camera_direction": "Wide scenic sunset shot, zooming out slowly as they wave goodbye."
+    }
+  ],
+  "moral_hi": "मिलजुलकर काम करने से बड़े से बड़ा काम भी आसान और मजेदार बन जाता है।",
+  "moral_en": "Working together makes even the biggest challenges easy and fun."
 }
