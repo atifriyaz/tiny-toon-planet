@@ -104,13 +104,18 @@ async def synthesize(text, voice, target):
     await communicate.save(str(target))
 
 
-def make_thumbnail(image_path, title, output_path):
+def make_thumbnail(image_path, title, output_path, language):
     image = Image.open(image_path).convert("RGB").resize((1280, 720))
     overlay = Image.new("RGBA", image.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
     draw.rectangle((0, 500, 1280, 720), fill=(0, 0, 0, 165))
     try:
-        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 58)
+        font_path = (
+            "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf"
+            if language == "hi"
+            else "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
+        )
+        font = ImageFont.truetype(font_path, 58)
     except OSError:
         font = ImageFont.load_default()
     draw.text((55, 545), title[:55], font=font, fill="white", stroke_width=2, stroke_fill="black")
@@ -161,7 +166,7 @@ def render_language(episode, language, image_paths):
     ])
 
     thumbnail_path = OUTPUT / f"{date.today()}-thumbnail-{language}.jpg"
-    make_thumbnail(image_paths[0], title, thumbnail_path)
+    make_thumbnail(image_paths[0], title, thumbnail_path, language)
     print(f"Rendered {language} video: {video_path}")
 
 
