@@ -2,6 +2,12 @@ name: Tiny Toon Planet Scene Images
 
 "on":
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/image-generation.yml"
+      - "generate_images.py"
   schedule:
     - cron: "45 3 * * *"
 
