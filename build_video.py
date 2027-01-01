@@ -61,29 +61,54 @@ def make_image_prompt(scene, bible):
 
 
 def download_scene_image(prompt, target):
-    encoded = urllib.parse.quote(prompt, safe="")
-    url = (
-        f"https://image.pollinations.ai/prompt/{encoded}"
-        "?width=768&height=432&nologo=true"
+    account_id = os.environ.get("CLOUDFLARE_ACCOUNT_ID")
+    api_token = os.environ.get("CLOUDFLARE_API_TOKEN")
+    if not account_id or not api_token:
+        raise RuntimeError(
+            "Missing CLOUDFLARE_ACCOUNT_ID or CLOUDFLARE_API_TOKEN GitHub Actions secret"
+        )
+
+    endpoint = (
+        "https://api.cloudflare.com/client/v4/accounts/"
+        f"{account_id}/ai/run/@cf/black-forest-labs/flux-1-schnell"
     )
+    payload = json.dumps({"prompt": prompt, "steps": 4}).encode("utf-8")
+    request = urllib.request.Request(
+        endpoint,
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {api_token}",
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": "TinyToonPlanet/1.0",
+        },
+        method="POST",
+    )
+
     last_error = None
     for attempt in range(3):
         try:
-            request = urllib.request.Request(
-                url, headers={"User-Agent": "TinyToonPlanet/1.0"}
-            )
-            with urllib.request.urlopen(request, timeout=180) as response:
-                data = response.read()
+            with urllib.request.urlopen(request, timeout=300) as response:
+                result = json.loads(response.read().decode("utf-8"))
+            image_b64 = result.get("result", {}).get("image")
+            if not image_b64:
+                raise RuntimeError(
+                    "Cloudflare Workers AI returned no image: "
+                    + json.dumps(result.get("errors", result))[:1200]
+                )
+            import base64
+            image_bytes = base64.b64decode(image_b64)
             from io import BytesIO
-            image = Image.open(BytesIO(data)).convert("RGB")
+            image = Image.open(BytesIO(image_bytes)).convert("RGB")
             image.save(target, "JPEG", quality=92)
+            print(f"Generated image with Cloudflare Workers AI: {target}")
             return
         except Exception as error:
             last_error = error
-            print(f"Image attempt {attempt + 1}/3 failed: {error}")
+            print(f"Cloudflare image attempt {attempt + 1}/3 failed: {error}")
             if attempt < 2:
-                time.sleep(50)
-    raise RuntimeError(f"Could not create scene image: {last_error}")
+                time.sleep(20 * (attempt + 1))
+    raise RuntimeError(f"Cloudflare Workers AI image generation failed: {last_error}")
 
 
 def scene_text(scene, language):
