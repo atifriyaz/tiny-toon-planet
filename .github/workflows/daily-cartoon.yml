@@ -53,6 +53,9 @@ jobs:
         run: python generate.py
 
       - name: Create cartoon images, voiceovers and videos
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: python build_video.py
 
       - name: Upload videos to YouTube
