@@ -1,350 +1,311 @@
 {
-  "title_hi": "चिक्कू और उड़ने वाला जादुई छाता",
-  "title_en": "Chiku and the Flying Magic Umbrella",
-  "description_hi": "चिक्कू, मिली और टोटो को एक जादुई छाता मिलता है जो उन्हें बादलों की सैर पर ले जाता है।",
-  "description_en": "Chiku, Mili, and Toto discover a magical umbrella that takes them on a wonderful sky adventure.",
+  "title_hi": "चिक्कू और खोया हुआ रोबोट",
+  "title_en": "Chiku and the Lost Robot",
+  "description_hi": "चिक्कू खरगोश, मिली लोमड़ी औरोटो रोबोट एक जादुई चमकते जंगल में एक खोए हुए स्टार-पपी की मदद करते हैं और सच्ची दोस्ती सीखते हैं।",
+  "description_en": "Chiku the rabbit, Mili the fox, and Toto the robot help a lost star-puppy in a magical glowing forest and learn the true meaning of friendship.",
   "target_duration_seconds": 300,
   "character_bible": [
     {
-      "name": "Chiku",
-      "description": "A cute, cheerful little rabbit with fluffy white fur, wearing bright red overalls."
+      "name_hi": "चिक्कू",
+      "name_en": "Chiku",
+      "description_hi": "एक प्यारा, हँसमुख छोटा खरगोश जो हमेशा नीले रंग की शर्ट पहनता है।",
+      "description_en": "A cute, cheerful little rabbit who always wears a blue shirt."
     },
     {
-      "name": "Mili",
-      "description": "A clever and friendly little fox with vibrant orange fur, wearing a cute blue dress."
+      "name_hi": "मिली",
+      "name_en": "Mili",
+      "description_hi": "एक चतुर, मिलनसार छोटी लोमड़ी जो गुलाबी स्कर्ट और चश्मा पहनती है।",
+      "description_en": "A clever, friendly little fox wearing a pink skirt and glasses."
     },
     {
-      "name": "Toto",
-      "description": "A funny, lovable little robot with parrot-like colorful metallic feathers and glowing green eyes."
+      "name_hi": "ोटो",
+      "name_en": "Toto",
+      "description_hi": "एक मज़ेदार, प्यारा रोबोट जिसके पास तोते जैसी रंगीन चोंच और पंख हैं।",
+      "description_en": "A funny, lovable robot with parrot-like colorful beak and wings."
     }
   ],
   "scenes": [
     {
       "scene_number": 1,
-      "visual_description": "Bright sunny morning in a vibrant green meadow. Chiku the rabbit, Mili the fox, and Toto the robot are playing happily near a colorful flower bed. Cinematic lighting, high-quality 3D animation.",
-      "narrator_hi": "एक सुनहरी सुबह, नन्हे चिक्कू खरगोश, प्यारी मिली लोमड़ी और उनके रोबोट दोस्त टोटो हरे-भरे मैदान में खेल रहे थे। तभी अचानक आसमान से एक चमकता हुआ लाल छाता नीचे गिरा।",
-      "narrator_en": "On a bright sunny morning, Chiku the little rabbit, Mili the friendly fox, and their robot friend Toto were playing in a green meadow. Suddenly, a glowing red umbrella fell from the sky.",
+      "visual_description": "3D vibrant opening shot of a magical glowing forest at sunrise. Chiku the cheerful rabbit in a blue shirt hops around joyfully, Mili the clever fox in a pink skirt holds a map, and Toto the funny robot with parrot features flaps his metallic wings.",
+      "narrator_hi": "आज Tiny Toon Planet में सुबह बहुत सुहानी है! हमारे प्यारे दोस्त चिक्कू, मिली और ओटो एक नए रोमांच के लिए पूरी तरह तैयार हैं।",
+      "narrator_en": "It is a beautiful morning here on Tiny Toon Planet! Our lovely friends Chiku, Mili, and Toto are fully ready for a brand new exciting adventure together.",
       "dialogues": [
         {
           "character": "Chiku",
-          "text_hi": "अरे वाह! यह लाल छाता आसमान से कैसे टपका?",
-          "text_en": "Oh wow! How did this red umbrella fall from the sky?"
+          "text_hi": "वाह दोस्तों! आज का जंगल कितना रंगीन और चमकीला लग रहा है!",
+          "text_en": "Wow friends! How colorful and glowing the forest looks today!"
         },
         {
           "character": "Mili",
-          "text_hi": "यह तो बहुत सुंदर और जादुई लग रहा है!",
-          "text_en": "This looks so beautiful and magical!"
-        },
-        {
-          "character": "Toto",
-          "text_hi": "रार्र! जादुई छाता! इसे खोलकर देखते हैं दोस्तों!",
-          "text_en": "Squawk! Magic umbrella! Let us open it and see, friends!"
+          "text_hi": "हाँ चिक्कू! मेरे नक्शे के मुताबिक आज हमें कोई खास सरप्राइज मिलने वाला है।",
+          "text_en": "Yes Chiku! According to my map, we are going to find a special surprise today."
         }
       ],
-      "sound_effects": "Cheerful background music, soft wind blowing, whoosh sound as the umbrella lands.",
-      "camera_direction": "Wide shot of the meadow zooming in on the glowing red umbrella."
+      "sound_effects": "Cheerful bird chirping, soft magical sparkle sounds, light footsteps.",
+      "camera_direction": "Wide panning shot moving from left to right, slowly zooming in on the three friends."
     },
     {
       "scene_number": 2,
-      "visual_description": "Close-up of Chiku holding the red umbrella handle. The umbrella suddenly pops open with magical sparkly dust falling around them. Bright colors, cheerful expressions.",
-      "narrator_hi": "जैसे ही चिक्कू ने छाते को छुआ, वह अपने आप खुल गया और चारों तरफ सुनहरी चमक बिखरने लगी।",
-      "narrator_en": "As soon as Chiku touched the umbrella, it popped open by itself and golden sparkles scattered all around them.",
+      "visual_description": "Close up of Toto the robot spinning around happily, making funny robotic squawks while colorful leaves fall gently from the tall crystal trees around them.",
+      "narrator_hi": "ओटो रोबोट हमेशा की तरह मस्ती के मूड में है। वह अपने तोते जैसे पंख फड़फड़ाता है और खुशी से नाचने लगता है।",
+      "narrator_en": "Toto the robot is in a playful mood as always. He flaps his parrot-like wings and starts dancing around with pure joy.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "देखो! इसमें से तो जादुई सितारे निकल रहे हैं!",
-          "text_en": "Look! Magical stars are coming out of it!"
-        },
-        {
-          "character": "Mili",
-          "text_hi": "मुझे लगता है यह साधारण छाता बिल्कुल नहीं है।",
-          "text_en": "I think this is definitely not an ordinary umbrella."
-        },
-        {
           "character": "Toto",
-          "text_hi": "रार्र! उड़ान भरने के लिए तैयार हो जाओ!",
-          "text_en": "Squawk! Get ready for takeoff!"
+          "text_hi": "रॉबोटिक बीप-बूप! नाचो-नाचो, ओटो चला सबसे आगे!",
+          "text_en": "Robotic beep-boop! Dance-dance, Toto leads the way!"
+        },
+        {
+          "character": "Chiku",
+          "text_hi": "अरे ओटो, संभलकर! कहीं तुम किसी जादुई पेड़ से मत टकरा जाना।",
+          "text_en": "Hey Toto, watch out! Make sure you don't bump into a magic tree."
         }
       ],
-      "sound_effects": "Magical chime sounds, sparkling magic wand sound effect.",
-      "camera_direction": "Medium shot shifting to close-up on the sparkling umbrella."
+      "sound_effects": "Mechanical whirring, cheerful robotic beeps, soft rustling of leaves.",
+      "camera_direction": "Medium close-up tracking shot following Toto spinning and turning."
     },
     {
       "scene_number": 3,
-      "visual_description": "The umbrella lifts Chiku, Mili, and Toto off the ground into the air. They hold onto each other, looking surprised and thrilled as they float upward. Fluffy white clouds surround them.",
-      "narrator_hi": "अचानक छाते ने हवा में जोर से खींच, तीनों दोस्तों को हवा में उठा लिया। वे खुशी से चिल्ला उठे क्योंकि वे अब बादलों की तरफ उड़ रहे थे।",
-      "narrator_en": "Suddenly, the umbrella pulled gently and lifted all three friends into the air. They shouted with joy as they began floating towards the clouds.",
+      "visual_description": "Mili stops near a giant glowing mushroom bush and points excitedly at a soft whimpering sound coming from inside the purple leaves.",
+      "narrator_hi": "तभी अचानक झाड़ियों के पीछे से एक अजीब सी आवाज सुनाई देती है। मिली तुरंत रुक जाती है और अपने दोस्तों को चुप रहने का इशारा करती है।",
+      "narrator_en": "Suddenly, a strange sound is heard from behind the bushes. Mili stops instantly and gestures to her friends to keep quiet.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "हूरा! हम आसमान में उड़ रहे हैं!",
-          "text_en": "Hooray! We are flying in the sky!"
-        },
-        {
           "character": "Mili",
-          "text_hi": "यह सवारी कितनी रोमांचक और मजेदार है!",
-          "text_en": "How exciting and fun this ride is!"
+          "text_hi": "शुश्श! सुनो दोस्तों, झाड़ियों के पास से रोने की आवाज आ रही है।",
+          "text_en": "Shush! Listen friends, there is a crying sound coming from near the bushes."
         },
         {
-          "character": "Toto",
-          "text_hi": "रार्र! मेरे रोबोट पंख भी अब उड़ने लगे हैं!",
-          "text_en": "Squawk! My robot wings are flying too!"
+          "character": "Chiku",
+          "text_hi": "अरे! चलो चलकर देखते हैं, शायद किसी को हमारी मदद चाहिए।",
+          "text_en": "Oh! Let's go and check, maybe someone needs our help."
         }
       ],
-      "sound_effects": "Whoosh of wind, joyful laughter, magical floating sound.",
-      "camera_direction": "Low angle tracking shot moving upward with the floating characters."
+      "sound_effects": "Soft rustling, tiny whimpering sound, gentle wind chimes.",
+      "camera_direction": "Medium shot focusing on Mili pointing, then panning toward the glowing bushes."
     },
     {
       "scene_number": 4,
-      "visual_description": "The trio floats past soft, marshmallow-like pink and white clouds. They try to touch the fluffy clouds with giggles and bright smiles. Cinematic lighting.",
-      "narrator_hi": "वे रूई जैसे मुलायम बादलों के बीच से गुजर रहे थे। चिक्कू ने अपना हाथ बढ़ाया और बादलों को छूकर महसूस किया।",
-      "narrator_en": "They were passing through soft marshmallow-like clouds. Chiku reached out his hand and touched the fluffy clouds with delight.",
+      "visual_description": "Chiku gently pushes aside the purple glowing leaves to reveal a tiny, adorable star-puppy with sparkling glowing fur who looks lost and scared.",
+      "narrator_hi": "चिक्कू धीरे से पत्तियां हटाता है और देखता है कि वहां एक छोटा, चमकता हुआ स्टार-पपी बैठा है जो बहुत डरा हुआ लग रहा है।",
+      "narrator_en": "Chiku gently pushes the leaves aside and discovers a tiny, glowing star-puppy sitting there looking very scared and lost.",
       "dialogues": [
         {
           "character": "Chiku",
-          "text_hi": "ये बादल तो बिल्कुल कॉटन कैंडी जैसे नरम हैं।",
-          "text_en": "These clouds are as soft as cotton candy."
-        },
-        {
-          "character": "Mili",
-          "text_hi": "यहाँ से हमारा घर और ज़मीन कितनी छोटी दिख रही है!",
-          "text_en": "Look how tiny our home and the ground look from up here!"
+          "text_hi": "ओह बेचारा! डरो मत छोटे दोस्त, हम सब तुम्हारे पक्के दोस्त हैं।",
+          "text_en": "Oh poor thing! Don't be scared little friend, we are all your good friends."
         },
         {
           "character": "Toto",
-          "text_hi": "रार्र! सूरज मामा हमें नमस्ते कह रहे हैं!",
-          "text_en": "Squawk! Uncle Sun is saying hello to us!"
+          "text_hi": "ट्वीट-ट्वीट! पपी बहुत प्यारा है, पर यह यहां अकेला क्यों है?",
+          "text_en": "Tweet-tweet! The puppy is so cute, but why is he all alone here?"
         }
       ],
-      "sound_effects": "Giggling, gentle wind breeze, soft musical notes.",
-      "camera_direction": "Wide panoramic shot showing the vast sky and tiny ground below."
+      "sound_effects": "Soft puppy whimper, gentle magical chime when fur sparkles.",
+      "camera_direction": "Close-up shot of the star-puppy's expressive face, then pulling back to show all characters."
     },
     {
       "scene_number": 5,
-      "visual_description": "A sudden gust of wind blows, spinning the umbrella around and making the characters wobble slightly. They look playfully startled.",
-      "narrator_hi": "तभी अचानक एक तेज हवा का झोंका आया और छाता गोल-गोल घूमने लगा। तीनों दोस्त संभलने की कोशिश करने लगे।",
-      "narrator_en": "Suddenly, a strong gust of wind blew by, making the umbrella spin in circles. The three friends tried to hold on tight while laughing.",
+      "visual_description": "Mili kneels down next to the star-puppy, offering it a glowing berry from her little pouch while smiling warmly to comfort it.",
+      "narrator_hi": "मिली प्यार से स्टार-पपी के पास बैठती है और उसे अपने थैले से एक मीठा चमकता हुआ फल खाने को देती है।",
+      "narrator_en": "Mili sits down lovingly next to the star-puppy and offers it a sweet glowing berry from her pouch to eat.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "संभलकर दोस्तों! हवा थोड़ी तेज हो गई है।",
-          "text_en": "Hold on tight, friends! The wind is getting a bit strong."
-        },
-        {
           "character": "Mili",
-          "text_hi": "सब लोग कसकर पकड़ो, कोई डरने की बात नहीं है।",
-          "text_en": "Everyone hold on firmly, there is nothing to be afraid of."
+          "text_hi": "लगता है यह अपना रास्ता भटक गया है। ये लो बेटा, यह मीठा फल खाओ।",
+          "text_en": "It looks like he lost his way. Here you go little one, eat this sweet fruit."
         },
         {
-          "character": "Toto",
-          "text_hi": "रार्र! टोटो का सिस्टम थोड़ा हिल गया है!",
-          "text_en": "Squawk! Toto's system is wobbling a bit!"
+          "character": "Chiku",
+          "text_hi": "देखो, अब यह हंस रहा है! हमें इसके घर का रास्ता ढूंढना चाहिए।",
+          "text_en": "Look, he is smiling now! We should find the way to his home."
         }
       ],
-      "sound_effects": "Wind howling softly, spinning swoosh sound, playful gasps.",
-      "camera_direction": "Dynamic spinning camera angle capturing the playful turbulence."
+      "sound_effects": "Happy puppy bark, soft munching sound, warm musical notes.",
+      "camera_direction": "Medium shot framing Mili feeding the puppy with Chiku and Toto watching happily."
     },
     {
       "scene_number": 6,
-      "visual_description": "The umbrella guides them safely towards a floating cloud playground where friendly little cloud creatures live. Bright, colorful, and cheerful atmosphere.",
-      "narrator_hi": "हवा उन्हें शांत करते हुए बादलों के एक सुंदर खेल के मैदान के पास ले आई, जहाँ छोटे-छोटे बादली जीव रहते थे।",
-      "narrator_en": "The wind safely guided them towards a wonderful cloud playground where friendly little cloud creatures lived.",
+      "visual_description": "Wide shot of the glowing crystal forest with a big sparkling rainbow bridge appearing in the distance across a gentle glowing stream.",
+      "narrator_hi": "नक्शे की मदद से मिली बताती है कि स्टार-पपी का घर जादुई इंद्रधनुषी पहाड़ी के उस पार चमकते हुए बादलों में है।",
+      "narrator_en": "With the help of her map, Mili explains that the star-puppy's home is across the magical rainbow hill up in the shining clouds.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "अरे वाह! यहाँ तो कितने सारे प्यारे दोस्त हमारा इंतजार कर रहे हैं।",
-          "text_en": "Oh wow! Look how many cute friends are waiting for us here."
-        },
-        {
           "character": "Mili",
-          "text_hi": "यह जगह तो सपनों की दुनिया जैसी है!",
-          "text_en": "This place is just like a dream world!"
+          "text_hi": "मेरे नक्शे के अनुसार, इसका घर उस इंद्रधनुषी पुल के उस पार है!",
+          "text_en": "According to my map, his home is just across that rainbow bridge!"
         },
         {
           "character": "Toto",
-          "text_hi": "रार्र! चलो इन नए दोस्तों के साथ खेलें!",
-          "text_en": "Squawk! Let us go play with these new friends!"
+          "text_hi": "रोबोटिक पंख तैयार! चलो उड़ते हैं उस खूबसूरत पुल की तरफ।",
+          "text_en": "Robotic wings ready! Let's fly towards that beautiful bridge."
         }
       ],
-      "sound_effects": "Cheerful whimsical music, gentle cloud chimes.",
-      "camera_direction": "Establishing shot panning across the floating cloud playground."
+      "sound_effects": "Magical harp strum, flowing water stream, sparkling wind sound.",
+      "camera_direction": "Wide panoramic shot showing the rainbow bridge and the distant glowing hills."
     },
     {
       "scene_number": 7,
-      "visual_description": "Chiku, Mili, and Toto land gently on a bouncy cloud trampoline. They bounce up and down with joyous expressions, surrounded by friendly cloud sprites.",
-      "narrator_hi": "छाता धीरे से एक चमकीले बादली झूले पर उतरा। तीनों दोस्त उछल-उछलकर खेलने लगे और बहुत खुश हुए।",
-      "narrator_en": "The umbrella landed softly on a bouncy cloud trampoline. The three friends started bouncing up and down, feeling immensely happy.",
+      "visual_description": "Chiku, Mili, Toto, and the happy star-puppy walk together across the colorful glowing rainbow bridge, laughing and playing with light bubbles.",
+      "narrator_hi": "सभी दोस्त मिलकर हंसते-गाते हुए इंद्रधनुषी पुल को पार करते हैं। ओटो हवा में बुलबुले उड़ाता है और स्टार-पपी उन पर कूदता है।",
+      "narrator_en": "All the friends happily walk and sing together across the rainbow bridge. Toto blows bubbles in the air and the star-puppy jumps on them.",
       "dialogues": [
         {
           "character": "Chiku",
-          "text_hi": "यह trampoline तो बादलों का बना हुआ है!",
-          "text_en": "This trampoline is made entirely of clouds!"
-        },
-        {
-          "character": "Mili",
-          "text_hi": "मैं हवा में सबसे ऊँचा उछल रही हूँ!",
-          "text_en": "I am bouncing the highest up in the air!"
+          "text_hi": "यह सफर कितना मजेदार है! साथ मिलकर चलना हमेशा अच्छा लगता है।",
+          "text_en": "How fun this journey is! Walking together always feels wonderful."
         },
         {
           "character": "Toto",
-          "text_hi": "रार्र! बूँद-बूँद उछलो और मजे करो!",
-          "text_en": "Squawk! Bounce and have fun all around!"
+          "text_hi": "पपी बुलबुओं के साथ खेल रहा है, हा-हा! यह बहुत मजाकिया है।",
+          "text_en": "The puppy is playing with the bubbles, haha! This is so funny."
         }
       ],
-      "sound_effects": "Boing sound effects, happy laughter, playful background tune.",
-      "camera_direction": "Medium shot tracking the vertical bouncing motion of the characters."
+      "sound_effects": "Bubble pop sounds, cheerful laughter, light footsteps on crystal bridge.",
+      "camera_direction": "Side tracking shot moving alongside the walking friends in 16:9 widescreen."
     },
     {
       "scene_number": 8,
-      "visual_description": "A little cloud creature offers them sweet rainbow fruit from a floating basket. Chiku, Mili, and Toto gratefully accept the treat.",
-      "narrator_hi": "एक छोटे बादली जीव ने मुस्कुराते हुए उन्हें इंद्रधनुषी फलों की एक टोकरी दी। सबने प्यार से फल खाए।",
-      "narrator_en": "A cute little cloud creature smiled and offered them a basket of sweet rainbow fruits. Everyone happily accepted the treat.",
+      "visual_description": "Suddenly, a giant playful wind gust blows Mili's map out of her hands, sending it fluttering up towards the high tree branches.",
+      "narrator_hi": "अचानक तेज हवा का एक झोंका आता है और मिली का जादुई नक्शा उड़कर ऊंचे पेड़ की टंगती हुई शाखा पर जा फंसता है।",
+      "narrator_en": "Suddenly, a strong gust of wind blows and Mili's magical map flies up and gets stuck high on a tall tree branch.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "शुक्रिया छोटे दोस्त! यह फल बहुत मीठा है।",
-          "text_en": "Thank you little friend! This fruit is so sweet."
-        },
-        {
           "character": "Mili",
-          "text_hi": "यहाँ के सभी लोग कितने मिलनसार और प्यारे हैं।",
-          "text_en": "Everyone here is so friendly and lovely."
+          "text_hi": "अरे नहीं! मेरा नक्शा हवा में उड़कर पेड़ पर अटक गया है!",
+          "text_en": "Oh no! My map flew away in the wind and got stuck on the tree!"
         },
         {
-          "character": "Toto",
-          "text_hi": "रार्र! टोटो को मीठे फल बहुत पसंद हैं!",
-          "text_en": "Squawk! Toto loves sweet fruits very much!"
+          "character": "Chiku",
+          "text_hi": "फिक्र मत करो मिली, हम सब मिलकर इसे नीचे ले आएंगे।",
+          "text_en": "Don't worry Mili, we will all get it down together."
         }
       ],
-      "sound_effects": "Munching sounds, cheerful magical twinkles.",
-      "camera_direction": "Close-up shot on the characters sharing fruits with the cloud sprite."
+      "sound_effects": "Whoosh of wind, fluttering paper sound, gasp of surprise.",
+      "camera_direction": "Tilt-up camera movement from Mili looking up to the map stuck on the high branch."
     },
     {
       "scene_number": 9,
-      "visual_description": "The sun begins to set, painting the sky in gorgeous hues of orange, purple, and pink. The umbrella glows softly, signaling it is time to return.",
-      "narrator_hi": "सूरज ढलने लगा और आसमान नारंगी और गुलाबी रंगों से सज गया। जादुई छाता फिर से चमकने लगा, जो वापसी का संकेत था।",
-      "narrator_en": "The sun began to set, painting the sky in gorgeous hues of orange and pink. The magic umbrella glowed softly, signaling it was time to return home.",
+      "visual_description": "Toto uses his mechanical parrot wings to fly upward, skillfully grabbing the map with his robotic beak and bringing it back safely.",
+      "narrator_hi": "ओटो अपनी रोबोटिक उड़ान का इस्तेमाल करता है और तेजी से ऊपर उड़कर अपनी चोंच से नक्शे को सुरक्षित बाहर निकाल लेता है।",
+      "narrator_en": "Toto uses his robotic flight and flies upward quickly, skillfully grabbing the map with his beak to bring it back safely.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "देखो दोस्तों, शाम हो रही है। लगता है हमें अब घर वापस चलना चाहिए।",
-          "text_en": "Look friends, evening is approaching. I think we should head back home now."
+          "character": "Toto",
+          "text_hi": "मिशन सफल! ओटो उड़ चला और नक्शा बचा लिया, ट्वीट-बीप!",
+          "text_en": "Mission successful! Toto flew up and saved the map, tweet-beep!"
         },
         {
           "character": "Mili",
-          "text_hi": "हाँ चिक्कू, हमारे माता-पिता हमारा इंतजार कर रहे होंगे।",
-          "text_en": "Yes Chiku, our parents must be waiting for us."
-        },
-        {
-          "character": "Toto",
-          "text_hi": "रार्र! अलविदा प्यारे बादलो और दोस्तों!",
-          "text_en": "Squawk! Goodbye dear clouds and friends!"
+          "text_hi": "वाह ओटो! तुम सच में हमारे सबसे अच्छे और समझदार रोबोट हो।",
+          "text_en": "Wow Toto! You are truly our best and cleverest robot."
         }
       ],
-      "sound_effects": "Soothing sunset music, gentle evening breeze.",
-      "camera_direction": "Wide sunset view panning down from the clouds to the colorful horizon."
+      "sound_effects": "Mechanical flapping wings, triumphant robotic cheerful chime.",
+      "camera_direction": "Low angle shot looking up at flying Toto swooping down with the map."
     },
     {
       "scene_number": 10,
-      "visual_description": "The cloud friends wave goodbye as Chiku, Mili, and Toto hold onto the glowing umbrella handle and begin their smooth descent back to the meadow.",
-      "narrator_hi": "बादल के दोस्तों ने हाथ हिलाकर उन्हें विदा किया और छाता धीरे-धीरे नीचे हरे-भरे मैदान की ओर उतरने लगा।",
-      "narrator_en": "The cloud friends waved goodbye as Chiku, Mili, and Toto held onto the glowing umbrella handle and began their smooth descent back to the meadow.",
+      "visual_description": "The group reaches a magnificent, sparkling cloud castle at the top of the hill where other friendly star-puppies welcome them with glowing lights.",
+      "narrator_hi": "थोड़ी ही देर में हमारे दोस्त स्टार-पपी के घर यानी खूबसूरत बादलों के महल तक पहुँच जाते हैं जहाँ उसका परिवार इंतज़ार कर रहा है।",
+      "narrator_en": "Shortly after, our friends reach the star-puppy's home, a beautiful cloud castle where his family is happily waiting.",
       "dialogues": [
         {
           "character": "Chiku",
-          "text_hi": "अलविदा! हम फिर से मिलने जरूर आएंगे।",
-          "text_en": "Goodbye! We will surely come back to visit again."
+          "text_hi": "देखो! वह रहा तुम्हारा घर और तुम्हारे परिवार वाले तुम्हारा इंतजार कर रहे हैं।",
+          "text_en": "Look! There is your home and your family members are waiting for you."
         },
         {
-          "character": "Mili",
-          "text_hi": "यह दिन हमारी जिंदगी का सबसे बेहतरीन दिन था।",
-          "text_en": "This day was the best day of our lives."
-        },
-        {
-          "character": "Toto",
-          "text_hi": "रार्र! सुरक्षित लैंडिंग की तैयारी करो!",
-          "text_en": "Squawk! Prepare for a safe landing!"
+          "character": "Star Puppy",
+          "text_hi": "भौं-भौं! स्टार चमक चमक! आप सबका बहुत-बहुत शुक्रिया दोस्तों!",
+          "text_en": "Bow-wow! Star sparkle sparkle! Thank you so much friends!"
         }
       ],
-      "sound_effects": "Melodic descending chimes, gentle whoosh of descending wind.",
-      "camera_direction": "Medium shot capturing the characters waving while gently floating downward."
+      "sound_effects": "Joyful puppy barks, magical welcoming chime, soft wind sound.",
+      "camera_direction": "Wide cinematic view of the cloud castle with characters entering from the foreground."
     },
     {
       "scene_number": 11,
-      "visual_description": "The umbrella lands softly back in the familiar flower meadow. The characters touch the grass with happy grins on their faces.",
-      "narrator_hi": "छाता वापस उसी फूलों वाले मैदान में धीरे से उतर गया। तीनों दोस्तों ने खुशी-खुशी सुरक्षित जमीन पर कदम रखा।",
-      "narrator_en": "The umbrella landed softly right back in the familiar flower meadow. The three friends joyfully stepped onto the safe ground.",
+      "visual_description": "The star-puppy's parents happily hug their little puppy while showering golden sparkling stars around Chiku, Mili, and Toto as a thank you.",
+      "narrator_hi": "स्टार-पपी के माता-पिता खुशी से अपने बच्चे को गले लगाते हैं और हमारे प्यारे दोस्तों को धन्यवाद देने के लिए सुनहरे तारे बरसाते हैं।",
+      "narrator_en": "The star-puppy's parents happily hug their little puppy and shower golden sparkling stars around Chiku, Mili, and Toto as a token of thanks.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "हम वापस अपनी ज़मीन पर आ गए हैं!",
-          "text_en": "We are back on our ground safely!"
-        },
-        {
           "character": "Mili",
-          "text_hi": "यह सफर सचमुच किसी जादू से कम नहीं था।",
-          "text_en": "This journey was truly nothing less than magic."
+          "text_hi": "दूसरों की मदद करना हमारा फर्ज है, और आज हमें बहुत खुशी मिली।",
+          "text_en": "Helping others is our duty, and today we are feeling so happy."
         },
         {
           "character": "Toto",
-          "text_hi": "रार्र! मिशन सफलतापूर्वक पूरा हुआ!",
-          "text_en": "Squawk! Mission successfully accomplished!"
+          "text_hi": "बीप-बीप! दोस्ती की ताकत सबसे बड़ी ताकत होती है!",
+          "text_en": "Beep-beep! The power of friendship is the greatest power of all!"
         }
       ],
-      "sound_effects": "Soft footsteps on grass, cheerful celebratory music.",
-      "camera_direction": "Wide shot of the meadow showing the characters landing gracefully."
+      "sound_effects": "Magical sparkle shower, warm joyful music swells up.",
+      "camera_direction": "Medium shot focusing on the warm emotional hug and glowing golden sparkles."
     },
     {
       "scene_number": 12,
-      "visual_description": "The magic umbrella gently closes itself and places its handle neatly on the grass. The sparkly glow fades into a peaceful, warm light.",
-      "narrator_hi": "जादुई छाता अपने आप धीरे से बंद हो गया और घास पर आराम से टिक गया। उसकी चमक अब एक शांत सुनहरी रोशनी में बदल गई थी।",
-      "narrator_en": "The magic umbrella gently closed by itself and rested neatly on the grass. Its sparkle faded into a peaceful, warm golden glow.",
+      "visual_description": "Chiku, Mili, and Toto wave goodbye with big warm smiles as the star-puppy happily wags its tail from the cloud castle entrance.",
+      "narrator_hi": "अब विदा लेने का समय आ गया है। चिक्कू, मिली और ओटो मुस्कुराते हुए अलविदा कहते हैं और स्टार-पपी भी खुशी से हाथ हिलाता है।",
+      "narrator_en": "Now it is time to say goodbye. Chiku, Mili, and Toto wave smilingly while the star-puppy happily wags its tail in return.",
       "dialogues": [
         {
           "character": "Chiku",
-          "text_hi": "लगता है इस जादुई छाते को भी अब आराम करना है।",
-          "text_en": "It looks like this magic umbrella needs to rest now too."
-        },
-        {
-          "character": "Mili",
-          "text_hi": "हमें इस अद्भुत अनुभव को हमेशा याद रखना चाहिए।",
-          "text_en": "We should always remember this wonderful adventure."
+          "text_hi": "अलविदा छोटे दोस्त! अपना ख्याल रखना और कभी हमसे मिलने आना।",
+          "text_en": "Goodbye little friend! Take care of yourself and come visit us sometime."
         },
         {
           "character": "Toto",
-          "text_hi": "रार्र! सबसे अच्छी जादुई यात्रा!",
-          "text_en": "Squawk! The best magical journey ever!"
+          "text_hi": "बाय-बाय पपी! रोबोट ओटो हमेशा तुम्हारी याद रखेगा!",
+          "text_en": "Bye-bye puppy! Robot Toto will always remember you!"
         }
       ],
-      "sound_effects": "Soft magical closing sound, heartwarming musical chord.",
-      "camera_direction": "Close-up shot of the resting closed umbrella on the green grass."
+      "sound_effects": "Friendly waving sounds, soft echoing magical goodbye chimes.",
+      "camera_direction": "Medium wide shot capturing the waving friends and the cloud castle background."
     },
     {
       "scene_number": 13,
-      "visual_description": "Chiku, Mili, and Toto hold hands and walk happily together towards their homes as the sun sets completely, leaving a starry night sky. Warm, emotional, and satisfying ending.",
-      "narrator_hi": "चिक्कू, मिली और टोटो ने एक-दूसरे का हाथ पकड़ा और मुस्कुराते हुए अपने घरों की ओर चल पड़े। उन्होंने सीखा कि मिलकर नई चीजें खोजना कितना मजेदार होता है।",
-      "narrator_en": "Chiku, Mili, and Toto held hands and walked happily towards their homes as the sun set completely, leaving a starry night sky. They learned how wonderful it is to explore new things together.",
+      "visual_description": "The three friends walk back together along the glowing trail as the sun sets, casting warm orange and purple hues across the magical forest.",
+      "narrator_hi": "सूरज ढलने लगा है और जादुई जंगल में सुंदर सुनहरी रोशनी फैल रही है। हमारे तीनों दोस्त खुशी-खुशी अपने घर की तरफ लौट रहे हैं।",
+      "narrator_en": "The sun begins to set, casting beautiful golden light across the magical forest. Our three friends happily walk back towards their home.",
       "dialogues": [
         {
-          "character": "Chiku",
-          "text_hi": "चलो दोस्तों, अब घर चलते हैं और कल एक और नया खेल खेलेंगे।",
-          "text_en": "Come friends, let us go home now and play another new game tomorrow."
-        },
-        {
           "character": "Mili",
-          "text_hi": "हाँ! कल हम फिर से नई मस्ती करेंगे।",
-          "text_en": "Yes! Tomorrow we will have more fun adventures."
+          "text_hi": "आज का दिन सचमुच बहुत जादुई और अच्छा रहा, है ना दोस्तों?",
+          "text_en": "Today was truly a very magical and wonderful day, wasn't it friends?"
         },
         {
-          "character": "Toto",
-          "text_hi": "रार्र! शुभ रात्रि दोस्तों!",
-          "text_en": "Squawk! Goodnight friends!"
+          "character": "Chiku",
+          "text_hi": "बिल्कुल मिली! क्योंकि सच्चे दोस्तों के साथ हर सफर आसान हो जाता है।",
+          "text_en": "Absolutely Mili! Because every journey becomes easy with true friends."
         }
       ],
-      "sound_effects": "Sweet lullaby-like closing music, crickets chirping softly at night.",
-      "camera_direction": "Wide cinematic shot of the three friends walking away into the starry sunset."
+      "sound_effects": "Gentle evening breeze, soft ambient nature sounds, soothing instrumental music.",
+      "camera_direction": "Wide shot showing silhouette of the three friends walking into the sunset."
+    },
+    {
+      "scene_number": 14,
+      "visual_description": "Final group shot of Chiku, Mili, and Toto standing together smiling brightly at the camera in front of their cozy treehouse on Tiny Toon Planet.",
+      "narrator_hi": "Tiny Toon Planet पर हर दिन एक नया पाठ और नई खुशी लेकर आता है। अगली बार फिर मिलेंगे एक नए रोमांच के साथ!",
+      "narrator_en": "Every day on Tiny Toon Planet brings a new lesson and new joy. We will meet again next time with a brand new adventure!",
+      "dialogues": [
+        {
+          "character": "Toto",
+          "text_hi": "ट्वीट-बीप! तब तक के लिए हंसते रहो और दोस्त बनाते रहो!",
+          "text_en": "Tweet-beep! Until then, keep smiling and keep making friends!"
+        },
+        {
+          "character": "Chiku",
+          "text_hi": "अलविदा दोस्तों! जल्द मिलेंगे!",
+          "text_en": "Goodbye friends! See you soon!"
+        }
+      ],
+      "sound_effects": "Upbeat cheerful theme music playing, bright magical sparkle chime.",
+      "camera_direction": "Medium close-up shot of the three main characters waving directly at the screen, slow fade out."
     }
   ],
-  "moral_hi": "नई चीजें खोजना और मिलजुलकर साझा करना जीवन का सबसे बड़ा आनंद है।",
-  "moral_en": "Exploring new things and sharing adventures together brings the greatest joy in life."
+  "moral_hi": "मदद करना और अच्छे दोस्त बनना ही जीवन की सबसे बड़ी खुशी है।",
+  "moral_en": "Helping others and being a good friend brings the greatest joy in life."
 }
