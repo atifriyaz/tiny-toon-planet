@@ -1,15 +1,8 @@
 name: Tiny Toon Planet Scene Images
 
 "on":
+  # Optional manual experiment only. Daily production has a local image fallback.
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/workflows/image-generation.yml"
-      - "generate_images.py"
-  schedule:
-    - cron: "45 3 * * *"
 
 permissions:
   contents: write
