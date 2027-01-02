@@ -285,9 +285,8 @@ def main():
     for index, scene in enumerate(scenes, 1):
         target = IMAGE_DIR / f"scene-{index:02d}.jpg"
         if not target.exists():
-            if index > 1:
-                print("Waiting 46 seconds to respect the free image endpoint limit...")
-                time.sleep(46)
+            # Rate-limited hosted generation falls back locally immediately;
+            # do not add long per-scene waits to the daily production run.
             download_scene_image(make_image_prompt(scene, bible), target)
         image_paths.append(target)
 
