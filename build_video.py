@@ -276,7 +276,7 @@ def render_language(episode, language, image_paths):
     short_concat = WORK / f"{language}-short-concat.txt"
     short_clips = clips[:2]
     short_concat.write_text(
-        "".join(f"file '{p.resolve().as_posix()}'\\n" for p in short_clips),
+        "".join(f"file '{p.resolve().as_posix()}'\n" for p in short_clips),
         encoding="utf-8"
     )
     short_path = OUTPUT / f"{date.today()}-tiny-toon-planet-{language}-short.mp4"
