@@ -271,6 +271,32 @@ def render_language(episode, language, image_paths):
 
     thumbnail_path = OUTPUT / f"{date.today()}-thumbnail-{language}.jpg"
     make_thumbnail(image_paths[0], title, thumbnail_path, language)
+
+    # Turn the opening two scenes into a vertical Short in the same language.
+    short_concat = WORK / f"{language}-short-concat.txt"
+    short_clips = clips[:2]
+    short_concat.write_text(
+        "".join(f"file '{p.resolve().as_posix()}'\\n" for p in short_clips),
+        encoding="utf-8"
+    )
+    short_path = OUTPUT / f"{date.today()}-tiny-toon-planet-{language}-short.mp4"
+    short_filter = (
+        "[0:v]split=2[bg][fg];"
+        "[bg]scale=1080:1920:force_original_aspect_ratio=increase,"
+        "crop=1080:1920,boxblur=20:10[blur];"
+        "[fg]scale=1080:1920:force_original_aspect_ratio=decrease[main];"
+        "[blur][main]overlay=(W-w)/2:(H-h)/2,setsar=1,format=yuv420p[v]"
+    )
+    run([
+        "ffmpeg", "-y", "-loglevel", "error",
+        "-f", "concat", "-safe", "0", "-i", str(short_concat),
+        "-t", "58", "-filter_complex", short_filter,
+        "-map", "[v]", "-map", "0:a?",
+        "-c:v", "libx264", "-preset", "ultrafast", "-crf", "25",
+        "-c:a", "aac", "-b:a", "128k",
+        "-movflags", "+faststart", str(short_path)
+    ])
+    print(f"Rendered {language} Short: {short_path}")
     print(f"Rendered {language} video: {video_path}")
 
 
